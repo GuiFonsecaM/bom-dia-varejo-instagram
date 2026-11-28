@@ -1699,7 +1699,30 @@
   "g1.globo.com/economia/agronegocios/noticia/2026/11/28/saude-educacao-gastos-familias-sudeste-nordeste-ibge.ghtml",
   "g1.globo.com/mundo/noticia/2026/11/28/brasileira-presa-na-russia-costura-uniformes-para-soldados-lutarem-na-ucrania-diz-defesa.ghtml",
   "g1.globo.com/df/distrito-federal/noticia/2026/11/27/btg-cria-fundo-de-investimento-para-comprar-ate-r-15-bilhao-em-creditos-consignados-do-brb.ghtml",
-  "mercadoeconsumo.com.br/27/11/2026/economia/receita-apreende-r-18-mi-em-produtos-chineses-sob-suspeita-de-falsificacao-no-rio-de-janeiro"
+  "mercadoeconsumo.com.br/27/11/2026/economia/receita-apreende-r-18-mi-em-produtos-chineses-sob-suspeita-de-falsificacao-no-rio-de-janeiro",
+  "g1.globo.com/mundo/noticia/2026/11/28/sancoes-e-bloqueio-dos-eua-fazem-moeda-iraniana-cair-para-3-milhoes-por-dolar-e-atingir-minima-historica.ghtml",
+  "g1.globo.com/mundo/noticia/2026/11/28/o-jihadismo-global-falhou-ou-esta-apenas-mudando-de-forma.ghtml",
+  "g1.globo.com/mundo/noticia/2026/11/28/saiba-o-que-esta-em-jogo-para-brasileiros-na-eleicao-da-espanha.ghtml",
+  "g1.globo.com/mundo/noticia/2026/11/28/leopardo-obeso-popular-na-china-e-liberado-da-dieta-por-causa-de-sua-idade.ghtml",
+  "g1.globo.com/politica/noticia/2026/11/28/preciso-trazer-um-top-diz-lula-sobre-escolha-de-trabuco-para-fazenda.ghtml",
+  "mercadoeconsumo.com.br/28/11/2026/black-friday/mercado-livre-amazon-e-ifood-lideram-ranking-de-reclamacoes-na-black-friday-2026",
+  "g1.globo.com/guia/guia-de-compras/depois-da-black-friday-48percent-dos-produtos-seguem-com-desconto-43percent-ficaram-mais-caros.ghtml",
+  "infomoney.com.br/consumo/black-friday-comercio-eletronico-movimenta-r-545-bi-na-6a-alta-anual-de-3",
+  "g1.globo.com/mundo/noticia/2026/11/28/terremoto-de-magnitude-5-atinge-california.ghtml",
+  "g1.globo.com/mundo/noticia/2026/11/28/erika-cheung-a-jovem-que-cresceu-na-pobreza-e-expos-a-fraude-milionaria-de-elizabeth-holmes-na-theranos.ghtml",
+  "g1.globo.com/mundo/noticia/2026/11/28/relatora-da-onu-que-denunciou-genocidio-em-gaza-e-proibida-de-entrar-na-costa-rica.ghtml",
+  "bbc.com/portuguese/articles/ckd718pyyqw7o",
+  "poder360.com.br/poder-internacional/quem-e-o-espiao-russo-que-pode-ser-trocado-por-atleta-brasileira",
+  "poder360.com.br/poder-internacional/argentina-perde-disputa-judicial-por-exploracao-de-petroleo-nas-malvinas",
+  "poder360.com.br/poder-justica/gilmar-enaltece-fhc-depois-de-lula-chama-lo-de-morto-vivo",
+  "g1.globo.com/mundo/noticia/2026/11/28/copiloto-de-helicoptero-que-transportou-papa-leao-xiv-morre-em-acidente-aereo-no-peru.ghtml",
+  "poder360.com.br/poder-governo/alckmin-na-seguranca-publica-e-boa-escolha-diz-tarso-genro",
+  "poder360.com.br/poder-internacional/milei-diz-nao-ter-interesse-em-ser-convidado-para-posse-de-lula",
+  "poder360.com.br/poder-saude/anvisa-diz-que-48-compram-caneta-emagrecedora-sem-receita",
+  "bbc.com/portuguese/articles/cm62pnnvpd30o",
+  "poder360.com.br/poder-gente/cleitinho-canta-em-abertura-do-show-de-zeze-di-camargo",
+  "g1.globo.com/politica/blog/andreia-sadi/post/2026/11/28/encontro-presidente-pl-valdemar-lula.ghtml",
+  "infomoney.com.br/mundo/sindicatos-de-aeroportos-de-paris-convocam-greve-antes-do-natal-por-melhores-salarios"
  ],
  "postados": [
   {
@@ -3075,6 +3098,20 @@
    "categoria": "Economia",
    "titulo": "Efeito Trabuco, dólar em queda e Vamos (VAMO3) dispara 33%: os destaques do Ibovespa na semana",
    "em": "2026-11-28 13:00",
+   "feed": false
+  },
+  {
+   "chave": "mercadoeconsumo.com.br/28/11/2026/black-friday/mercado-livre-amazon-e-ifood-lideram-ranking-de-reclamacoes-na-black-friday-2026",
+   "categoria": "Varejo",
+   "titulo": "Mercado Livre, Amazon e iFood lideram ranking de reclamações na Black Friday 2026",
+   "em": "2026-11-28 19:00",
+   "feed": true
+  },
+  {
+   "chave": "g1.globo.com/mundo/noticia/2026/11/28/sancoes-e-bloqueio-dos-eua-fazem-moeda-iraniana-cair-para-3-milhoes-por-dolar-e-atingir-minima-historica.ghtml",
+   "categoria": "Mundo",
+   "titulo": "Sanções e bloqueio dos EUA fazem moeda iraniana cair para 3 milhões por dólar e atingir mínima histórica",
+   "em": "2026-11-28 19:00",
    "feed": false
   }
  ]
