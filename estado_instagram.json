@@ -1775,7 +1775,26 @@
   "moneytimes.com.br/pf-prende-augusto-lima-ex-socio-de-vorcaro",
   "g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/28/ataque-hacker-tira-do-ar-servicos-de-previdencia-e-beneficios-do-governo-britanico.ghtml",
   "g1.globo.com/mundo/noticia/2026/11/28/bombardeio-casamento-em-mianmar.ghtml",
-  "g1.globo.com/mundo/noticia/2026/11/28/confrontos-eclodem-na-capital-da-albania-enquanto-manifestantes-pedem-a-renuncia-do-primeiro-ministro.ghtml"
+  "g1.globo.com/mundo/noticia/2026/11/28/confrontos-eclodem-na-capital-da-albania-enquanto-manifestantes-pedem-a-renuncia-do-primeiro-ministro.ghtml",
+  "g1.globo.com/mundo/noticia/2026/11/29/eleicao-na-espanha-tem-comparecimento-recorde-quem-se-beneficia.ghtml",
+  "infomoney.com.br/mercados/no-dia-seguinte-a-black-friday-2026-comercio-eletronico-fatura-11-menos-que-em-25",
+  "g1.globo.com/mundo/noticia/2026/11/29/eleicoes-espanha.ghtml",
+  "poder360.com.br/poder-economia/trabuco-diz-que-juros-altos-travam-reducao-do-custo-brasil",
+  "poder360.com.br/poder-internacional/pena-de-morte-para-terroristas-em-israel-pode-ser-aplicada-pela-1a-vez",
+  "poder360.com.br/poder-tech/spacex-nega-uso-de-starlink-por-forcas-iranianas",
+  "poder360.com.br/poder-brasil/minc-autoriza-captacao-de-r-197-bi-pela-lei-rouanet-em-2026",
+  "poder360.com.br/poder-tech/foguete-sul-coreano-sebit2-decola-de-base-no-maranhao",
+  "poder360.com.br/poder-internacional/suica-flexibiliza-exportacao-de-armas-para-36-paises",
+  "poder360.com.br/poder-internacional/opep-pede-seguranca-em-rotas-maritimas-para-estabilizar-mercado",
+  "infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques",
+  "poder360.com.br/poder-internacional/forca-aerea-investiga-incidente-de-proximidade-entre-3-avioes-em-voo",
+  "g1.globo.com/mundo/noticia/2026/11/29/como-a-imprensa-sensacionalista-do-seculo-19-transformou-em-mito-jack-o-estripador.ghtml",
+  "poder360.com.br/poder-economia/presidente-da-petrobras-tocara-sino-da-bolsa-de-nova-york",
+  "poder360.com.br/poder-gente/sarney-e-familia-aguardam-lancamento-de-foguete-no-maranhao",
+  "infomoney.com.br/onde-investir/os-10-maiores-riscos-para-seus-investimentos-em-2027",
+  "bbc.com/portuguese/articles/crgj3dvp7lp5o",
+  "bbc.com/portuguese/articles/cw987d8plejzo",
+  "mercadoeconsumo.com.br/29/11/2026/noticias-varejo/sony-inaugura-primeira-pop-up-pro-shop-no-brasil-em-sao-paulo"
  ],
  "postados": [
   {
@@ -3221,6 +3240,34 @@
    "categoria": "Política",
    "titulo": "Lula corre 3 km e diz ser “predestinado” a fazer país crescer",
    "em": "2026-11-29 13:00",
+   "feed": false
+  },
+  {
+   "chave": "infomoney.com.br/mercados/no-dia-seguinte-a-black-friday-2026-comercio-eletronico-fatura-11-menos-que-em-25",
+   "categoria": "Varejo",
+   "titulo": "No dia seguinte à Black Friday 2026, comércio eletrônico fatura 1,1% menos que em 25",
+   "em": "2026-11-29 19:00",
+   "feed": true
+  },
+  {
+   "chave": "g1.globo.com/mundo/noticia/2026/11/29/eleicao-na-espanha-tem-comparecimento-recorde-quem-se-beneficia.ghtml",
+   "categoria": "Mundo",
+   "titulo": "Eleição na Espanha tem comparecimento recorde: quem se beneficia?",
+   "em": "2026-11-29 19:00",
+   "feed": false
+  },
+  {
+   "chave": "poder360.com.br/poder-economia/trabuco-diz-que-juros-altos-travam-reducao-do-custo-brasil",
+   "categoria": "Política",
+   "titulo": "Trabuco diz que juros altos travam redução do Custo Brasil",
+   "em": "2026-11-29 19:00",
+   "feed": false
+  },
+  {
+   "chave": "infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques",
+   "categoria": "Economia",
+   "titulo": "Calendário econômico da semana: PIB no Brasil e emprego nos EUA são destaques",
+   "em": "2026-11-29 19:00",
    "feed": false
   }
  ]

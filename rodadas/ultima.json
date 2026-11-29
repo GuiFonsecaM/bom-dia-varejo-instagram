@@ -1,3 +1,168 @@
 {
-  "posts": []
+  "posts": [
+    {
+      "tipo": "noticia",
+      "categoria": "Varejo",
+      "manchete": "No dia seguinte à Black Friday 2026, comércio eletrônico fatura **1,1% menos que em 25**",
+      "subtitulo": "O comércio eletrônico faturou R$ 1,86 bilhão no sábado seguinte à Black Friday 2026",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/03/shutter-speed-BQ9usyzHx_w-unsplash.jpg",
+      "fonte": "InfoMoney",
+      "data": "29/11/2026",
+      "link": "https://www.infomoney.com.br/mercados/no-dia-seguinte-a-black-friday-2026-comercio-eletronico-fatura-11-menos-que-em-25/",
+      "materia": "",
+      "slides": [
+        {
+          "titulo": "O que aconteceu",
+          "topicos": [
+            "O comércio eletrônico faturou **R$ 1,86 bilhão** no sábado seguinte à Black Friday 2026, uma retração de **1,1%** frente ao mesmo dia de 2025, conforme dados da Neotrust, da Confi.",
+            "Apesar da queda no faturamento do sábado, a quantidade de unidades comercializadas no dia avançou **1,4%** em comparação ao ano anterior.",
+            "Na sexta-feira de Black Friday, o e-commerce movimentou **R$ 5,45 bilhões** com alta de **3%** e registrou **10,49 milhões** de pedidos, expansão de **10,5%** na comparação anual."
+          ]
+        },
+        {
+          "titulo": "Mais detalhes",
+          "topicos": [
+            "Na véspera, quinta-feira, o faturamento atingiu **R$ 2,94 bilhões** (avanço de **16,1%**) e o número de pedidos somou **19 milhões** (alta de **18,7%**).",
+            "A data dupla 11.11 movimentou **R$ 3,8 bilhões** em novembro, salto de **44,9%** sobre 2025, ilustrando a distribuição das compras ao longo do mês.",
+            "No sábado pós-Black Friday, a madrugada teve queda de **19,8%** no faturamento, enquanto a noite cresceu **3,1%** e os demais períodos ficaram estáveis."
+          ]
+        },
+        {
+          "titulo": "Contexto",
+          "topicos": [
+            "Entre os segmentos, Beleza e Perfumaria liderou com alta de **13,7%**, enquanto Informática despencou **17%** e Eletrônicos recuou **16,6%**."
+          ]
+        }
+      ],
+      "hashtags": [
+        "#BomDiaVarejo",
+        "#varejo",
+        "#supermercado",
+        "#atacarejo",
+        "#varejoalimentar"
+      ],
+      "feed": true
+    },
+    {
+      "tipo": "mundo",
+      "categoria": "Mundo",
+      "manchete": "Eleição na Espanha tem comparecimento recorde: **quem se beneficia?**",
+      "subtitulo": "A Espanha realizou neste domingo eleições gerais antecipadas convocadas pelo primeiro-ministro Pedro Sánchez",
+      "imagem": "https://s2-g1.glbimg.com/G0-p9U_33wWY-2TtmmM7PjN2faY=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/y/zIhynESPeOqSx2vUEKsA/whatsapp-image-2026-11-29-at-15.34.48-3-1-.jpeg",
+      "fonte": "g1 Mundo",
+      "data": "29/11/2026",
+      "link": "https://g1.globo.com/mundo/noticia/2026/11/29/eleicao-na-espanha-tem-comparecimento-recorde-quem-se-beneficia.ghtml",
+      "materia": "",
+      "slides": [
+        {
+          "titulo": "O que aconteceu",
+          "topicos": [
+            "A Espanha realizou neste domingo eleições gerais antecipadas convocadas pelo primeiro-ministro Pedro Sánchez, em meio a forte polarização política, debate migratório e crise habitacional.",
+            "Até as 18h locais (14h de Brasília), a participação atingiu **68,13%**, superando em **15 pontos percentuais** o mesmo horário de julho de 2023 e configurando um recorde para o período.",
+            "O recorde histórico de comparecimento ao fim da votação é de **79,97%**, registrado em 1982, e as urnas fecharam às 20h locais (16h de Brasília)."
+          ]
+        },
+        {
+          "titulo": "Mais detalhes",
+          "topicos": [
+            "A crise de moradia e a imigração foram centrais no pleito, com propostas divergentes: o PSOE propõe controle de aluguéis e **100 mil** imóveis públicos, enquanto o PP promete **1 milhão** de moradias.",
+            "A Espanha abriga cerca de **197 mil** brasileiros, segunda maior comunidade na Europa, com um fluxo que somou cerca de **10 mil** novos imigrantes do Brasil no terceiro trimestre de 2026.",
+            "O presidente Lula visitou Madri em 16 de novembro, ao lado do deputado André Janones, para apoiar Pedro Sánchez, gerando críticas da oposição espanhola sobre interferência externa."
+          ]
+        }
+      ],
+      "hashtags": [
+        "#BomDiaVarejo",
+        "#mundo",
+        "#economiaglobal",
+        "#noticias",
+        "#internacional"
+      ],
+      "feed": false
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Política",
+      "manchete": "Trabuco diz que juros altos travam redução **do Custo Brasil**",
+      "subtitulo": "",
+      "imagem": "https://static.poder360.com.br/uploads/2026/11/Luiz-Trabuco-em-aeroporto-apos-anuncio-para-Fazenda.jpg",
+      "fonte": "Poder360",
+      "data": "29/11/2026",
+      "link": "https://www.poder360.com.br/poder-economia/trabuco-diz-que-juros-altos-travam-reducao-do-custo-brasil/",
+      "materia": "",
+      "slides": [
+        {
+          "titulo": "O que aconteceu",
+          "topicos": [
+            "O futuro ministro da Fazenda, Luiz Carlos Trabuco, apontou que o custo do capital e os juros altos travam a competitividade do Brasil. A declaração consta em um artigo publicado no domingo (29.nov.2026) no jornal O Estado de S. Paulo, redigido antes de ele aceitar o convite de Lula.",
+            "Trabuco destacou que o país tem uma das maiores taxas de juros globais, cenário que paralisa investimentos, inovação e empreendedorismo. No texto, ele argumenta que combater o custo do capital é o passo fundamental para resolver outras questões de produtividade."
+          ]
+        },
+        {
+          "titulo": "Mais detalhes",
+          "topicos": [
+            "O futuro ministro mencionou um estudo do MBC, feito com apoio da Monitor Deloitte, que calcula o Custo Brasil em **R$ 3,5 trilhões** anuais. O valor equivale a **27,5%** do PIB de 2025 e incluiu pela primeira vez o impacto dos juros reais, da insegurança e da ilegalidade.",
+            "Gargalos como infraestrutura precária, insegurança e incerteza regulatória afetam a cadeia produtiva e chegam ao consumidor final na forma de preços mais altos ou menor oferta. Como exemplo, Trabuco citou indústrias modernizadas que ainda sofrem com falhas no transporte e na entrega."
+          ]
+        },
+        {
+          "titulo": "Contexto",
+          "topicos": [
+            "O texto defende medidas de curto, médio e longo prazos de forma conjunta para todos os setores, ressaltando avanços em escolaridade, abertura de empresas, digitalização pública e tecnologia. Para 2027, ele afirma que reduzir o Custo Brasil exigirá diálogo entre os Três Poderes."
+          ]
+        }
+      ],
+      "hashtags": [
+        "#BomDiaVarejo",
+        "#politica",
+        "#economia",
+        "#brasil",
+        "#noticias"
+      ],
+      "feed": false
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Economia",
+      "manchete": "Calendário econômico da semana: PIB no Brasil e emprego nos **EUA são destaques**",
+      "subtitulo": "",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2024/09/2024-09-12T124607Z_1_LYNXMPEK8B0I9_RTROPTP_3_USA-ECONOMY-JOBS.jpg",
+      "fonte": "InfoMoney",
+      "data": "29/11/2026",
+      "link": "https://www.infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques/",
+      "materia": "",
+      "slides": [
+        {
+          "titulo": "O que aconteceu",
+          "topicos": [
+            "Entre 30 de novembro e 04 de dezembro de 2026, a agenda econômica destaca a divulgação do PIB do terceiro trimestre do Brasil e os dados de emprego dos Estados Unidos.",
+            "O Bradesco projeta uma queda de **0,2%** no PIB brasileiro do terceiro trimestre, refletindo a desaceleração econômica decorrente dos juros restritivos.",
+            "O Itaú estima retrações de **0,1%** na indústria e de **1,7%** na agricultura, além de altas de **0,4%** em serviços, **0,1%** no consumo das famílias e **1,1%** em investimentos."
+          ]
+        },
+        {
+          "titulo": "Mais detalhes",
+          "topicos": [
+            "Na política brasileira, o foco recae sobre as futuras nomeações ministeriais para o próximo mandato presidencial, especialmente o chefe da Casa Civil, após a confirmação de Luiz Carlos Trabuco na Fazenda.",
+            "A agenda doméstica de segunda-feira traz o Caged de outubro, com expectativa de abertura de **100 mil** postos formais, o Indicador de Incerteza da Economia da FGV e o Relatório Focus."
+          ]
+        },
+        {
+          "titulo": "Contexto",
+          "topicos": [
+            "Na quarta-feira, o IBGE divulga o PIB do terceiro trimestre com previsão de retração trimestral de **0,2%**, enquanto a quinta-feira traz a Pesquisa Industrial Mensal de outubro com alta estimada em **0,5%**.",
+            "Nos Estados Unidos, os destaques da semana incluem o relatório JOLTS na terça-feira, os pedidos de auxílio-desemprego na quinta-feira e a taxa de desemprego de novembro na sexta-feira."
+          ]
+        }
+      ],
+      "hashtags": [
+        "#BomDiaVarejo",
+        "#economia",
+        "#varejo",
+        "#mercado",
+        "#negocios"
+      ],
+      "feed": false
+    }
+  ]
 }
