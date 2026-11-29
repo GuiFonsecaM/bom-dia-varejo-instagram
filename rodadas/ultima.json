@@ -2,29 +2,112 @@
   "posts": [
     {
       "tipo": "noticia",
-      "categoria": "Política",
-      "manchete": "Ministro da Educação diz que Pé-de-Meia Universitário **começa em março**",
+      "categoria": "Varejo",
+      "manchete": "Black Friday: **qual loja ofereceu mais descontos?**",
       "subtitulo": "",
-      "imagem": "https://s2-g1.glbimg.com/ZH3vW6fWRx5bSuP92iIKIUFje2Q=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/X/wtpawBQCqRshNAFBKgIw/55677007514-1efdff5fae-o.jpg",
-      "fonte": "g1 Política",
-      "data": "28/11/2026",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/28/ministro-da-educacao-diz-que-pe-de-meia-universitario-comeca-em-marco.ghtml",
+      "imagem": "https://s2-g1.glbimg.com/EF137OlRaVve2YoNbr17z3h4kQo=/3600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/4/bc5sWmQfuMvSBOvH41xQ/261123-header-blackfriday.png",
+      "fonte": "g1 Economia",
+      "data": "29/11/2026",
+      "link": "https://g1.globo.com/guia/guia-de-compras/black-friday-saiba-qual-loja-ofereceu-mais-descontos.ghtml",
       "materia": "",
       "slides": [
         {
           "titulo": "O que aconteceu",
           "topicos": [
-            "O ministro da Educação, Leonardo Barchini, anunciou neste sábado (28) que o programa Pé-de-Meia Universitário terá início em março, inicialmente voltado para alunos de universidades públicas inscritos no CadÚnico.",
-            "Os universitários beneficiados que não acumulam outros auxílios receberão uma bolsa mensal de **R$ 700** durante dez meses por ano letivo, somando **R$ 7 mil** anualmente.",
-            "Além da bolsa, o programa prevê um depósito mensal de **R$ 250** em uma caderneta de poupança ao longo de dez meses anuais, valor que ficará retido até o término da graduação."
+            "O Guia de Compras do g1 monitorou os preços de 74 produtos durante a Black Friday 2026 nas principais lojas da internet, abrangendo categorias de alta procura como celulares, TVs, eletrodomésticos, eletroportáteis e videogames.",
+            "A metodologia consistiu em buscas diárias a partir de 19/11 até o sábado (28), sendo realizada duas vezes no dia da Black Friday (27), especificamente à meia-noite e ao meio-dia."
           ]
         },
         {
           "titulo": "Mais detalhes",
           "topicos": [
-            "Após concluir um curso com duração de quatro anos, o aluno terá direito de retirar os **R$ 10 mil** acumulados na poupança, acrescidos da correção monetária pela inflação.",
-            "A partir do próximo ano, o Pé-de-Meia do Ensino Médio abrangerá todos os alunos da rede pública brasileira, ampliando o atendimento dos atuais **4,5 milhões** para mais de **7 milhões** de estudantes.",
-            "O ministério planeja ainda contemplar, no segundo semestre do próximo ano, estudantes da Educação de Jovens e Adultos (EJA) com até **29 anos** que estejam cursando o ensino médio."
+            "Foram descartadas operadoras de telefonia que atrelam aparelhos a planos mensais, além de comércios de produtos usados ou de procedência desconhecida, considerando sempre o valor estipulado para pagamento no cartão de crédito.",
+            "A verificação dos descontos reais comparou o menor valor encontrado na Black Friday (27/11) com a média registrada nas anotações iniciadas em 26/08, classificando os itens em reduções de menos de **5%**, entre **5%** e **15%**, ou acima de **15%**."
+          ]
+        },
+        {
+          "titulo": "Contexto",
+          "topicos": [
+            "Itens que mantiveram o valor ou ficaram mais encarecidos ficaram de fora das faixas de desconto, e a pesquisa considerou apenas os estabelecimentos listados no Google Shopping, desconsiderando o valor do frete e variações regionais ou via Pix."
+          ]
+        }
+      ],
+      "hashtags": [
+        "#BomDiaVarejo",
+        "#varejo",
+        "#supermercado",
+        "#atacarejo",
+        "#varejoalimentar"
+      ],
+      "feed": true
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Economia",
+      "manchete": "Trabuco na Fazenda: após euforia do mercado, veja os desafios para juros, **Previdência e emprego**",
+      "subtitulo": "A chegada de Luiz Carlos Trabuco ao Ministério da Fazenda gerou euforia no mercado financeiro",
+      "imagem": "https://s2-g1.glbimg.com/xLox4f-ZNGEObIVX9apnRhoLLPk=/3500x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2018/l/Q/Xui6KvR8u3a9CnM3VRcQ/2018-03-14t140319z-1282850438-rc18e918e880-rtrmadp-3-brazil-wef.jpg",
+      "fonte": "g1 Economia",
+      "data": "29/11/2026",
+      "link": "https://g1.globo.com/economia/noticia/2026/11/29/trabuco-na-fazenda-apos-euforia-do-mercado-veja-os-desafios-para-juros-previdencia-e-emprego.ghtml",
+      "materia": "",
+      "slides": [
+        {
+          "titulo": "O que aconteceu",
+          "topicos": [
+            "A chegada de Luiz Carlos Trabuco ao Ministério da Fazenda gerou euforia no mercado financeiro, com alta de **6%** no Ibovespa e forte queda de mais de **7%** no dólar ao longo da semana.",
+            "Especialistas apontam que o novo ministro precisará administrar o crescimento das despesas obrigatórias, o endividamento público e garantir recursos para políticas sociais e promessas de campanha de Lula."
+          ]
+        },
+        {
+          "titulo": "Mais detalhes",
+          "topicos": [
+            "O controle das contas públicas e a melhora nas expectativas inflacionárias sob a gestão de Trabuco poderão abrir espaço para o Banco Central reduzir a taxa Selic no futuro, diminuindo custos de crédito.",
+            "Entre os desafios estão a sustentabilidade da Previdência frente ao envelhecimento populacional, os impactos da valorização do salário mínimo e a necessidade de aprimorar critérios de acesso aos programas sociais."
+          ]
+        },
+        {
+          "titulo": "Contexto",
+          "topicos": [
+            "A agenda econômica também abrangerá o estímulo à formalização, o aumento da produtividade no mercado de trabalho, a implementação da reforma tributária e escolhas mais criteriosas para investimentos públicos.",
+            "Especialistas destacam que a reação do mercado dependerá da autonomia real de Trabuco para negociar reformas com o Congresso, rever despesas e resistir a pressões por gastos políticos."
+          ]
+        }
+      ],
+      "hashtags": [
+        "#BomDiaVarejo",
+        "#economia",
+        "#varejo",
+        "#mercado",
+        "#negocios"
+      ],
+      "feed": false
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Política",
+      "manchete": "Augusto Lima, que voltou a ser preso pela PF, **é ligado a petistas da Bahia**",
+      "subtitulo": "",
+      "imagem": "https://s2-g1.glbimg.com/UsaPhmoYqbwKUDf2_GIW04mai1g=/1646x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/Q/g0MHKZQWaDvLRI5yPQLQ/banco-pleno.jpg",
+      "fonte": "g1 Política",
+      "data": "29/11/2026",
+      "link": "https://g1.globo.com/politica/noticia/2026/11/28/augusto-lima-que-voltou-a-ser-preso-pela-pf-e-ligado-a-petistas-da-bahia.ghtml",
+      "materia": "",
+      "slides": [
+        {
+          "titulo": "O que aconteceu",
+          "topicos": [
+            "A Polícia Federal prendeu novamente neste sábado (28) o ex-banqueiro Augusto Lima por violar medida cautelar que o proibia de administrar ou gerir empresas.",
+            "Lima havia sido detido inicialmente em novembro de 2025 na primeira fase da operação Compliance Zero, sendo solto dias depois com restrições ao lado de executivos do Banco Master.",
+            "O ex-banqueiro era sócio controlador do Banco Pleno, instituição liquidada em fevereiro deste ano por determinação do Banco Central."
+          ]
+        },
+        {
+          "titulo": "Mais detalhes",
+          "topicos": [
+            "O Banco Pleno teve origem com o Credcesta, um cartão de crédito consignado vinculado a uma rede de supermercados estatal da Bahia.",
+            "As investigações apontam que o Credcesta expandiu suas operações na Bahia durante o mandato do ex-governador Rui Costa, com Lima possuindo ligações com políticos petistas baianos, incluindo Costa e o senador Jaques Wagner.",
+            "Jaques Wagner, que nega irregularidades, chegou a ser alvo de uma operação da Polícia Federal realizada no mês de junho."
           ]
         }
       ],
@@ -35,7 +118,49 @@
         "#brasil",
         "#noticias"
       ],
-      "feed": true
+      "feed": false
+    },
+    {
+      "tipo": "mundo",
+      "categoria": "Mundo",
+      "manchete": "Espanha: temor com imigração pode levar extrema direita ao governo pela 1ª vez desde a **ditadura de Franco**",
+      "subtitulo": "",
+      "imagem": "https://s2-g1.glbimg.com/R4sVxG5pgBnOCur4DG-l5CuxVKc=/4000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/Y/p/241g9rSz2uyG8TizvfBQ/000-1lo2if.jpg",
+      "fonte": "g1 Mundo",
+      "data": "29/11/2026",
+      "link": "https://g1.globo.com/mundo/noticia/2026/11/29/espanha-temor-com-imigracao-pode-levar-extrema-direita-ao-governo-pela-1a-vez-desde-a-ditadura-de-franco.ghtml",
+      "materia": "",
+      "slides": [
+        {
+          "titulo": "O que aconteceu",
+          "topicos": [
+            "A Espanha realiza uma eleição parlamentar no próximo domingo (29) que pode colocar a extrema direita no poder pela primeira vez desde a morte do ditador Francisco Franco, em 1975.",
+            "O partido Vox, liderado por Santiago Abascal, tenta conquistar espaço no governo fazendo uma campanha de linha dura baseada na expulsão de migrantes e na priorização dos cidadãos locais.",
+            "O cenário político atual foi influenciado por fortes fluxos migratórios e por uma anistia concedida pelo governo a **1 milhão** de pessoas em situação irregular."
+          ]
+        },
+        {
+          "titulo": "Mais detalhes",
+          "topicos": [
+            "Para chegar ao poder, o Vox aposta em se tornar decisivo em uma coalizão com o tradicional e conservador Partido Popular (PP), apoiando o líder Alberto Núñez Feijóo como primeiro-ministro.",
+            "O atual primeiro-ministro, Pedro Sánchez, defende a imigração como impulso para a economia e alerta que um governo incluindo o Vox representaria um enorme retrocesso democrático de 40 a **50 anos**."
+          ]
+        },
+        {
+          "titulo": "Contexto",
+          "topicos": [
+            "Enquanto o Vox culpa a imigração pela alta na demanda por moradia e pelo impacto nos serviços públicos, o partido de Sánchez aposta que o custo de vida e moradia terão mais peso nas urnas."
+          ]
+        }
+      ],
+      "hashtags": [
+        "#BomDiaVarejo",
+        "#mundo",
+        "#economiaglobal",
+        "#noticias",
+        "#internacional"
+      ],
+      "feed": false
     }
   ]
 }

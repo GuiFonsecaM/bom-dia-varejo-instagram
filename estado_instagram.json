@@ -1723,7 +1723,35 @@
   "poder360.com.br/poder-gente/cleitinho-canta-em-abertura-do-show-de-zeze-di-camargo",
   "g1.globo.com/politica/blog/andreia-sadi/post/2026/11/28/encontro-presidente-pl-valdemar-lula.ghtml",
   "infomoney.com.br/mundo/sindicatos-de-aeroportos-de-paris-convocam-greve-antes-do-natal-por-melhores-salarios",
-  "g1.globo.com/politica/noticia/2026/11/28/ministro-da-educacao-diz-que-pe-de-meia-universitario-comeca-em-marco.ghtml"
+  "g1.globo.com/politica/noticia/2026/11/28/ministro-da-educacao-diz-que-pe-de-meia-universitario-comeca-em-marco.ghtml",
+  "g1.globo.com/economia/noticia/2026/11/29/trabuco-na-fazenda-apos-euforia-do-mercado-veja-os-desafios-para-juros-previdencia-e-emprego.ghtml",
+  "g1.globo.com/politica/noticia/2026/11/28/augusto-lima-que-voltou-a-ser-preso-pela-pf-e-ligado-a-petistas-da-bahia.ghtml",
+  "g1.globo.com/empreendedorismo/pegn/noticia/2026/11/29/lojinha-dentro-do-proprio-restaurante.ghtml",
+  "g1.globo.com/trabalho-e-carreira/noticia/2026/11/29/13o-salario-prazo-calculadora-valores.ghtml",
+  "g1.globo.com/mundo/noticia/2026/11/29/espanha-temor-com-imigracao-pode-levar-extrema-direita-ao-governo-pela-1a-vez-desde-a-ditadura-de-franco.ghtml",
+  "g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/produtores-de-abacaxi-do-noroeste-paulista-reclamam-de-baixa-margem-de-lucro.ghtml",
+  "poder360.com.br/poder-saude/substancias-em-uva-jabuticaba-e-berinjela-podem-beneficiar-coracao",
+  "g1.globo.com/es/espirito-santo/agronegocios/noticia/2026/11/29/preco-do-tomate-dispara-no-es-com-chuvas-falta-de-mao-de-obra-e-alta-dos-insumos.ghtml",
+  "g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/11/29/para-que-serve-o-carimbo-na-carne-preciso-tirar-antes-de-comer-saiba-o-que-ele-significa.ghtml",
+  "g1.globo.com/carros/noticia/2026/11/29/ia-no-carro-vale-a-pena-o-g1-testou-o-gemini-no-renault-boreal-e-conta-os-pontos-fortes-e-fracos.ghtml",
+  "g1.globo.com/df/distrito-federal/noticia/2026/11/29/atrasos-contratos-em-risco-e-ate-falha-de-seguranca-entenda-crise-do-brb-com-tribunais.ghtml",
+  "g1.globo.com/mundo/noticia/2026/11/29/espanha-vai-as-urnas-com-eleicoes-acirradas-protestos-e-inspiracao-no-brasil.ghtml",
+  "g1.globo.com/politica/noticia/2026/11/29/congresso-pecs-judiciario-levantamento.ghtml",
+  "mercadoeconsumo.com.br/28/11/2026/noticias-varejo/iron-studios-transforma-loja-em-ponto-de-encontro-gratuito-para-fas-de-vingadores-doutor-destino",
+  "poder360.com.br/poder-justica/entenda-o-que-e-o-credcesta-negocio-de-augusto-lima",
+  "poder360.com.br/poder-china/china-desenvolve-mais-de-300-tecnologias-essenciais-para-6g",
+  "bbc.com/portuguese/articles/cqwy4wm4n377o",
+  "poder360.com.br/poder-educacao/sp-impulsiona-polo-de-pesquisas-em-tecnologias-assistivas",
+  "poder360.com.br/poder-agro/agroflorestas-estocam-ate-219-toneladas-de-carbono-por-hectare",
+  "poder360.com.br/poder-china/eleicoes-nos-eua-ameacam-expansao-de-centros-de-dados",
+  "poder360.com.br/poder-governo/governo-lanca-concessoes-para-revitalizar-patrimonios-historicos",
+  "g1.globo.com/mundo/noticia/2026/11/29/espanha-direita-ganha-forca-entre-jovens-nas-eleicoes-legislativas-antecipadas.ghtml",
+  "g1.globo.com/mundo/noticia/2026/11/29/guerra-hibrida-sabotagem-russa-europa-aumentou-16percent-diz-instituto.ghtml",
+  "g1.globo.com/mundo/noticia/2026/11/29/taiwan-abre-caminho-para-retomada-da-energia-nuclear-apos-referendo.ghtml",
+  "g1.globo.com/mundo/noticia/2026/11/28/ira-usou-starlink-em-ataques-contra-forcas-dos-eua-e-deixou-musk-furioso-diz-jornal.ghtml",
+  "bbc.com/portuguese/articles/cqx2xrejxz19o",
+  "bbc.com/portuguese/articles/c69w9dvnrnxro",
+  "bbc.com/portuguese/articles/cm894ejjld27o"
  ],
  "postados": [
   {
@@ -3121,6 +3149,27 @@
    "titulo": "Ministro da Educação diz que Pé-de-Meia Universitário começa em março",
    "em": "2026-11-28 21:48",
    "feed": true
+  },
+  {
+   "chave": "g1.globo.com/economia/noticia/2026/11/29/trabuco-na-fazenda-apos-euforia-do-mercado-veja-os-desafios-para-juros-previdencia-e-emprego.ghtml",
+   "categoria": "Economia",
+   "titulo": "Trabuco na Fazenda: após euforia do mercado, veja os desafios para juros, Previdência e emprego",
+   "em": "2026-11-29 09:00",
+   "feed": false
+  },
+  {
+   "chave": "g1.globo.com/politica/noticia/2026/11/28/augusto-lima-que-voltou-a-ser-preso-pela-pf-e-ligado-a-petistas-da-bahia.ghtml",
+   "categoria": "Política",
+   "titulo": "Augusto Lima, que voltou a ser preso pela PF, é ligado a petistas da Bahia",
+   "em": "2026-11-29 09:00",
+   "feed": false
+  },
+  {
+   "chave": "g1.globo.com/mundo/noticia/2026/11/29/espanha-temor-com-imigracao-pode-levar-extrema-direita-ao-governo-pela-1a-vez-desde-a-ditadura-de-franco.ghtml",
+   "categoria": "Mundo",
+   "titulo": "Espanha: temor com imigração pode levar extrema direita ao governo pela 1ª vez desde a ditadura de Franco",
+   "em": "2026-11-29 09:00",
+   "feed": false
   }
  ]
 }
