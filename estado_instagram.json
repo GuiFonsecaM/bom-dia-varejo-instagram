@@ -1722,7 +1722,8 @@
   "bbc.com/portuguese/articles/cm62pnnvpd30o",
   "poder360.com.br/poder-gente/cleitinho-canta-em-abertura-do-show-de-zeze-di-camargo",
   "g1.globo.com/politica/blog/andreia-sadi/post/2026/11/28/encontro-presidente-pl-valdemar-lula.ghtml",
-  "infomoney.com.br/mundo/sindicatos-de-aeroportos-de-paris-convocam-greve-antes-do-natal-por-melhores-salarios"
+  "infomoney.com.br/mundo/sindicatos-de-aeroportos-de-paris-convocam-greve-antes-do-natal-por-melhores-salarios",
+  "g1.globo.com/politica/noticia/2026/11/28/ministro-da-educacao-diz-que-pe-de-meia-universitario-comeca-em-marco.ghtml"
  ],
  "postados": [
   {
@@ -3113,6 +3114,13 @@
    "titulo": "Sanções e bloqueio dos EUA fazem moeda iraniana cair para 3 milhões por dólar e atingir mínima histórica",
    "em": "2026-11-28 19:00",
    "feed": false
+  },
+  {
+   "chave": "g1.globo.com/politica/noticia/2026/11/28/ministro-da-educacao-diz-que-pe-de-meia-universitario-comeca-em-marco.ghtml",
+   "categoria": "Política",
+   "titulo": "Ministro da Educação diz que Pé-de-Meia Universitário começa em março",
+   "em": "2026-11-28 21:48",
+   "feed": true
   }
  ]
 }

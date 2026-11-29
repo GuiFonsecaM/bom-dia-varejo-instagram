@@ -2,80 +2,6 @@
   "posts": [
     {
       "tipo": "noticia",
-      "categoria": "Varejo",
-      "manchete": "Mercado Livre, Amazon e iFood lideram ranking de reclamações na **Black Friday 2026**",
-      "subtitulo": "Mercado Livre, Amazon, iFood, Magazine Luiza e McDonald's lideraram as reclamações na Black Friday 2026",
-      "imagem": "https://mercadoeconsumo.com.br/wp-content/uploads/2026/10/black_friday_varejo_envato.webp",
-      "fonte": "Mercado & Consumo",
-      "data": "28/11/2026",
-      "link": "https://mercadoeconsumo.com.br/28/11/2026/black-friday/mercado-livre-amazon-e-ifood-lideram-ranking-de-reclamacoes-na-black-friday-2026/",
-      "materia": "",
-      "slides": [
-        {
-          "titulo": "O que aconteceu",
-          "topicos": [
-            "Mercado Livre, Amazon, iFood, Magazine Luiza e McDonald's lideraram as reclamações na Black Friday 2026, segundo levantamento do Reclame Aqui.",
-            "O portal registrou 9.395 queixas entre as 12h do dia 25 de novembro e as 22h de 27 de novembro, volume menor que o de edições anteriores.",
-            "Empresas de alimentação como iFood, McDonald's e 99Food somaram 566 queixas, impulsionadas pela compra de itens de mercado, mercearia e farmácia."
-          ]
-        },
-        {
-          "titulo": "Mais detalhes",
-          "topicos": [
-            "O iFood teve alta de reclamações pela ampliação de ofertas de mercado e farmácia, enquanto o McDonald's concentrou queixas em seu aplicativo próprio.",
-            "Os principais problemas relatados foram atrasos nas entregas, itens faltantes e falhas no resgate de cupons em pedidos de delivery.",
-            "No Mercado Livre, houve relatos de TVs e consoles já pagos que foram cancelados, cupons não aplicados e alteração de preços no carrinho."
-          ]
-        }
-      ],
-      "hashtags": [
-        "#BomDiaVarejo",
-        "#varejo",
-        "#supermercado",
-        "#atacarejo",
-        "#varejoalimentar"
-      ],
-      "feed": true
-    },
-    {
-      "tipo": "mundo",
-      "categoria": "Mundo",
-      "manchete": "Sanções e bloqueio dos EUA fazem moeda iraniana cair para **3 milhões** por dólar e atingir mínima histórica",
-      "subtitulo": "A moeda do Irã caiu para uma mínima histórica neste sábado (28)",
-      "imagem": "https://s2-g1.glbimg.com/E7h3ozcRs_ZYETzCyslKbmobM9M=/5000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/n/9RoUo5TtSi0dgPAh11qg/2026-07-13t092001z-835446081-rc2tcmavf1y0-rtrmadp-3-iran-crisis.jpg",
-      "fonte": "g1 Mundo",
-      "data": "28/11/2026",
-      "link": "https://g1.globo.com/mundo/noticia/2026/11/28/sancoes-e-bloqueio-dos-eua-fazem-moeda-iraniana-cair-para-3-milhoes-por-dolar-e-atingir-minima-historica.ghtml",
-      "materia": "",
-      "slides": [
-        {
-          "titulo": "O que aconteceu",
-          "topicos": [
-            "A moeda do Irã caiu para uma mínima histórica neste sábado (28), aproximando-se da marca de **3 milhões** de riais por dólar em meio à inflação e a sanções dos EUA.",
-            "O site bon-bast.com indicou o dólar a cerca de **2,990 milhões** de riais, ante **2,938 milhões** na sexta-feira (27), enquanto o alanchand.com registrou **2,997 milhões** de riais, alta de **1,77%**.",
-            "O país vive um forte surto inflacionário agravado por um conflito de nove meses, com disparada nos preços dos alimentos e inflação acumulada de **88,7%** em outubro frente a igual mês do ano passado."
-          ]
-        },
-        {
-          "titulo": "Mais detalhes",
-          "topicos": [
-            "A inflação média anual atingiu **76,8%**, e o encarecimento no grupo de alimentos e bebidas chegou a **112,6%** no período de **12 meses**, conforme o Centro de Estatística do Irã.",
-            "Os EUA restabeleceram o bloqueio naval aos portos iranianos em julho e criaram a Força-Tarefa Iron Gate no início de novembro para conter a circulação de armas e materiais sancionados.",
-            "A Casa Branca impôs novas sanções para isolar o Irã da economia global e desarticular redes bancárias paralelas, gerando forte desvalorização que levou cidadãos a buscarem dólares e ouro."
-          ]
-        }
-      ],
-      "hashtags": [
-        "#BomDiaVarejo",
-        "#mundo",
-        "#economiaglobal",
-        "#noticias",
-        "#internacional"
-      ],
-      "feed": false
-    },
-    {
-      "tipo": "noticia",
       "categoria": "Política",
       "manchete": "Ministro da Educação diz que Pé-de-Meia Universitário **começa em março**",
       "subtitulo": "",
@@ -109,7 +35,7 @@
         "#brasil",
         "#noticias"
       ],
-      "feed": false
+      "feed": true
     }
   ]
 }
