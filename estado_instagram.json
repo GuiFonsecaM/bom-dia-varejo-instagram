@@ -1751,7 +1751,31 @@
   "g1.globo.com/mundo/noticia/2026/11/28/ira-usou-starlink-em-ataques-contra-forcas-dos-eua-e-deixou-musk-furioso-diz-jornal.ghtml",
   "bbc.com/portuguese/articles/cqx2xrejxz19o",
   "bbc.com/portuguese/articles/c69w9dvnrnxro",
-  "bbc.com/portuguese/articles/cm894ejjld27o"
+  "bbc.com/portuguese/articles/cm894ejjld27o",
+  "g1.globo.com/guia/guia-de-compras/black-friday-saiba-qual-loja-ofereceu-mais-descontos.ghtml",
+  "g1.globo.com/mundo/noticia/2026/11/29/ultimos-na-fila-da-moradia-os-brasileiros-afetados-pela-crise-habitacional-que-levou-as-eleicoes-antecipadas-na-espanha.ghtml",
+  "g1.globo.com/loterias/mega-sena/noticia/2026/11/29/mega-sena-concurso-3092-confira-os-numeros-sorteados.ghtml",
+  "moneytimes.com.br/pib-do-brasil-e-payroll-dos-eua-mexem-com-o-mercado-na-semana-confira-a-agenda-economica-jcav",
+  "poder360.com.br/poder-governo/lula-corre-3-km-e-diz-ser-predestinado-a-fazer-pais-crescer",
+  "g1.globo.com/politica/noticia/2026/11/29/lula-participa-de-corrida-do-mec-e-diz-que-vai-continuar-investindo-em-educacao-no-quarto-mandato-sera-o-mandato-da-minha-vida.ghtml",
+  "g1.globo.com/mundo/noticia/2026/11/29/primeiro-ministro-pede-votacao-em-massa-para-conter-o-avanco-da-direita-na-espanha.ghtml",
+  "poder360.com.br/poder-congresso/kim-kataguiri-propoe-plebiscito-para-aumento-de-salario-no-congresso",
+  "poder360.com.br/poder-internacional/muculmanos-podem-superar-cristaos-e-liderar-religioes-ate-2035",
+  "bbc.com/portuguese/articles/cqx2xrx7p4pko",
+  "poder360.com.br/poder-governo/padilha-defende-ajuste-fiscal-e-deixa-cargo-nas-maos-de-lula",
+  "poder360.com.br/poder-governo/apos-aceno-de-valdemar-a-lula-pt-diz-que-nao-aceita-negociar-anistia",
+  "poder360.com.br/poder-tech/suv-xiaomi-tem-teto-expansivel-cama-retratil-e-custa-us-42-mil-na-china",
+  "poder360.com.br/poder-gente/personal-publica-video-de-quando-orientava-exercicios-de-fhc",
+  "poder360.com.br/poder-brasil/familias-de-vitimas-da-chapecoense-devem-aceitar-acordo-de-r-125-mi",
+  "bbc.com/portuguese/articles/c6vg2p80vqjdo",
+  "g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/edinho-diz-que-lula-dialoga-com-todos-mas-que-anistia-a-golpistas-e-inegociavel-para-o-pt.ghtml",
+  "moneytimes.com.br/apos-caminhada-lula-diz-que-investimento-precisa-estar-acima-de-20-do-pib",
+  "moneytimes.com.br/sem-inss-e-sem-aposentadoria-proposta-de-micropensoes-busca-levar-protecao-a-motoristas-e-entregadores-de-aplicativo-mlim",
+  "bbc.com/portuguese/articles/cqwy4nr40wvvo",
+  "moneytimes.com.br/pf-prende-augusto-lima-ex-socio-de-vorcaro",
+  "g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/28/ataque-hacker-tira-do-ar-servicos-de-previdencia-e-beneficios-do-governo-britanico.ghtml",
+  "g1.globo.com/mundo/noticia/2026/11/28/bombardeio-casamento-em-mianmar.ghtml",
+  "g1.globo.com/mundo/noticia/2026/11/28/confrontos-eclodem-na-capital-da-albania-enquanto-manifestantes-pedem-a-renuncia-do-primeiro-ministro.ghtml"
  ],
  "postados": [
   {
@@ -3169,6 +3193,34 @@
    "categoria": "Mundo",
    "titulo": "Espanha: temor com imigração pode levar extrema direita ao governo pela 1ª vez desde a ditadura de Franco",
    "em": "2026-11-29 09:00",
+   "feed": false
+  },
+  {
+   "chave": "g1.globo.com/guia/guia-de-compras/black-friday-saiba-qual-loja-ofereceu-mais-descontos.ghtml",
+   "categoria": "Varejo",
+   "titulo": "Black Friday: qual loja ofereceu mais descontos?",
+   "em": "2026-11-29 13:00",
+   "feed": true
+  },
+  {
+   "chave": "g1.globo.com/mundo/noticia/2026/11/29/ultimos-na-fila-da-moradia-os-brasileiros-afetados-pela-crise-habitacional-que-levou-as-eleicoes-antecipadas-na-espanha.ghtml",
+   "categoria": "Mundo",
+   "titulo": "'Últimos na fila' da moradia: os brasileiros afetados pela crise habitacional que levou às eleições antecipadas na Espanha",
+   "em": "2026-11-29 13:00",
+   "feed": false
+  },
+  {
+   "chave": "g1.globo.com/loterias/mega-sena/noticia/2026/11/29/mega-sena-concurso-3092-confira-os-numeros-sorteados.ghtml",
+   "categoria": "Economia",
+   "titulo": "Mega-Sena, concurso 3.092: confira os números sorteados",
+   "em": "2026-11-29 13:00",
+   "feed": false
+  },
+  {
+   "chave": "poder360.com.br/poder-governo/lula-corre-3-km-e-diz-ser-predestinado-a-fazer-pais-crescer",
+   "categoria": "Política",
+   "titulo": "Lula corre 3 km e diz ser “predestinado” a fazer país crescer",
+   "em": "2026-11-29 13:00",
    "feed": false
   }
  ]
