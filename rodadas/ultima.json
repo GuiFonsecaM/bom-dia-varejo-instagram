@@ -3,33 +3,27 @@
     {
       "tipo": "noticia",
       "categoria": "Varejo",
-      "manchete": "Vendas online na Black Friday crescem **3%** e movimentam R$ 5,45 bilhões, aponta Neotrust",
-      "subtitulo": "O comércio eletrônico brasileiro alcançou R$ 5,45 bilhões em faturamento na sexta-feira de Black Friday",
-      "imagem": "https://mercadoeconsumo.com.br/wp-content/uploads/2026/10/BLACK_FRIDAY-envatoblack-friday-Copy.gif",
-      "fonte": "Mercado & Consumo",
+      "manchete": "Consumo de carne de porco deve bater recorde este ano, com carne bovina mais cara, **mostra relatório do Itaú**",
+      "subtitulo": "O consumo de carne suína no Brasil deve crescer 7% este ano em relação a 2025",
+      "imagem": "https://s2-g1.glbimg.com/_W9ffH5KRDeGN4O01BSKz_yafhs=/1263x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/v/A/AUYVU7QASVcOOHa4shaQ/lombo.jpg",
+      "fonte": "g1 Economia",
       "data": "30/11/2026",
-      "link": "https://mercadoeconsumo.com.br/29/11/2026/black-friday/numero-de-pedidos-avancou-em-ritmo-superior-ao-do-faturamento-com-alta-de-105-para-1049-milhoes/",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/consumo-de-carne-de-porco-deve-bater-recorde-este-ano-com-carne-bovina-mais-cara-mostra-relatorio-do-itau.ghtml",
       "materia": "",
       "slides": [
         {
           "titulo": "O que aconteceu",
           "topicos": [
-            "O comércio eletrônico brasileiro alcançou **R$ 5,45 bilhões** em faturamento na sexta-feira de Black Friday, registrando um crescimento de **3%** em relação à edição de 2025, conforme dados da Neotrust.",
-            "O volume de pedidos subiu **10,5%** e chegou a **10,49 milhões**, enquanto o tíquete médio caiu **5,5%**, recuando de **R$ 549,83** para **R$ 519,79.**"
+            "O consumo de carne suína no Brasil deve crescer **7%** este ano em relação a 2025, atingindo o recorde de **4,5 milhões** de toneladas, segundo o Itaú BBA.",
+            "O volume equivale a 21,3 quilos por habitante, impulsionado pelo encarecimento da carne bovina, que tornou o porco uma opção mais barata.",
+            "Apesar do consumo recorde, a produção tem crescido acima da capacidade de absorção, gerando excesso de oferta e pressionando as margens dos produtores."
           ]
         },
         {
           "titulo": "Mais detalhes",
           "topicos": [
-            "A soma de quinta e sexta-feira atingiu **R$ 8,39 bilhões** em vendas, o que representa uma alta de **7,2%** na comparação anual, com um total de **19 milhões** de pedidos, alta de **18,7%**. Isoladamente, a quinta-feira registrou faturamento de **R$ 2,94 bilhões**, avanço de **16,1%**.",
-            "A categoria de eletrodomésticos liderou o faturamento da sexta-feira com **R$ 794,1 milhões** (+**6,1%**), seguida por telefonia com **R$ 451,8 milhões** (+**4,7%**) e moda e acessórios com **R$ 414,8 milhões** (+**2,4%**)."
-          ]
-        },
-        {
-          "titulo": "Contexto",
-          "topicos": [
-            "O setor de beleza e perfumaria foi o que mais alavancou o crescimento na data, com alta de **21,2%** e faturamento de **R$ 293,2 milhões**, enquanto eletrônicos (-**18,4%**), informática (-**13,9%**) e games (-**1,2%**) registraram quedas.",
-            "O período da noite concentrou **35,6%** das vendas da sexta-feira, totalizando **R$ 1,94 bilhão** (alta de **7,1%**), com pico de faturamento entre 19h e 19h59, quando o setor movimentou **R$ 357,7 milhões** (+**12,7%**)."
+            "As Filipinas, principal destino da carne suína brasileira, suspenderam as compras por 60 dias e investigam a adoção de salvaguardas para 2027.",
+            "A suinocultura também monitora os custos de produção para 2027, visto que problemas climáticos na segunda safra de milho podem encarecer a ração."
           ]
         }
       ],
@@ -43,72 +37,78 @@
       "feed": true
     },
     {
-      "tipo": "mundo",
-      "categoria": "Mundo",
-      "manchete": "As razões para a vitória da direita na Espanha — e o que pode mudar com a entrada da direita **radical no governo**",
-      "subtitulo": "Nas eleições da Espanha com mais de 99% dos votos apurados",
-      "imagem": "https://s2-g1.glbimg.com/llWI0flEA_WCHs48muiHPqNQ2GY=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/L/QceCdGR0aKeAIdP08ilw/design-sem-nome-2026-11-30t071513.884.jpg",
-      "fonte": "g1 Mundo",
+      "tipo": "noticia",
+      "categoria": "Economia",
+      "manchete": "Dólar e Ibovespa operam em alta, **com foco em dados econômicos e exterior**",
+      "subtitulo": "Na segunda‑feira (30), o dólar subiu 0,85% e cotava R$ 5,5616 às 10h10",
+      "imagem": "https://s2-g1.glbimg.com/-HnGAPPLwDhg1ObIWIAwecHY6OA=/3500x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/8/w/SC7F9ETieI2CPsUDnQMw/2024-12-26t121802z-1-lynxmpekbp07d-rtroptp-4-turkey-money-counterfeit-dollars.jpg",
+      "fonte": "g1 Economia",
       "data": "30/11/2026",
-      "link": "https://g1.globo.com/mundo/noticia/2026/11/30/as-razoes-para-a-vitoria-da-direita-na-espanha-e-o-que-pode-mudar-com-a-entrada-da-direita-radical-no-governo.ghtml",
+      "link": "https://g1.globo.com/economia/noticia/2026/11/30/dolar-ibovespa.ghtml",
       "materia": "",
       "slides": [
         {
           "titulo": "O que aconteceu",
           "topicos": [
-            "Nas eleições da Espanha com mais de **99%** dos votos apurados, o conservador Partido Popular (PP) obteve **32%** dos votos e 132 cadeiras, enquanto o PSOE conquistou **28%** e 116 assentos.",
-            "O Vox, partido de extrema direita liderado por Santiago Abascal, alcançou **16%** dos votos e 52 cadeiras, tornando-se essencial para formar governo, já que o PP não obteve maioria absoluta no Congresso.",
-            "Para governar, o candidato indicado pelo rei precisa receber pelo menos 176 votos de deputados em uma primeira votação ou maioria simples em segundo turno realizado 48 horas depois."
+            "Na segunda‑feira (30), o dólar subiu **0,85%** e cotava **R$ 5,5616** às 10h10, enquanto o Ibovespa avançava **0,31%** e marcava 177.119 pontos.",
+            "Na semana, o dólar recuou **7,07%** e o Ibovespa acumulou alta de **6,13%**; no mês, o dólar ganhou **1,29%** e o Ibovespa **5,15%**; no ano, o dólar subiu **0,47%** e o Ibovespa **9,59%**.",
+            "Investidores aguardam indicadores: PIB do Brasil previsto para quarta‑feira, relatório de emprego payroll dos EUA na sexta, divulgação do Caged à tarde e as novas projeções do Boletim Focus."
           ]
         },
         {
           "titulo": "Mais detalhes",
           "topicos": [
-            "O governo de Pedro Sánchez sofreu forte desgaste devido a casos de corrupção envolvendo aliados próximos, à crise migratória em Ceuta e a falhas na gestão ferroviária que deixaram 115 mortos.",
-            "O PP prometeu reduzir impostos, reformar o imposto de renda com isenções para jovens de 18 a **35 anos** no primeiro ano de trabalho e facilitar a construção de **1 milhão** de moradias em **4 anos**."
+            "O Banco Central informou que a dívida bruta do Brasil atingiu **83,7%** do PIB em outubro.",
+            "O governo anunciou na quinta‑feira (26) que Luiz Carlos Trabuco, presidente do conselho de administração do Bradesco, assumirá o Ministério da Fazenda a partir de 2027, sendo o primeiro ministro confirmado para o quarto mandato de Lula; Trabuco tem **75 anos**."
           ]
         },
         {
           "titulo": "Contexto",
           "topicos": [
-            "PP e Vox planejam endurecer o controle de fronteiras, proibir regularizações em massa de imigrantes ilegais, revogar a Lei da Habitação de 2023 e eliminar o cronograma de fechamento de usinas nucleares."
+            "A indicação de Trabuco, próximo de Lula, foi vista como sinal de maior compromisso com o equilíbrio das contas públicas; Lula pretende aprovar uma PEC de ajuste fiscal antes do recesso parlamentar, que começa em 23 de dezembro.",
+            "Trabuco integra o Conselhão desde 2023, já criticou a taxa Selic de **13,75%** ao ano, participou de encontros com Lula e foi sondado para a Fazenda em 2014, mas recusou o convite na época."
           ]
         }
       ],
       "hashtags": [
         "#BomDiaVarejo",
-        "#mundo",
-        "#economiaglobal",
-        "#noticias",
-        "#internacional"
+        "#economia",
+        "#varejo",
+        "#mercado",
+        "#negocios"
       ],
       "feed": false
     },
     {
       "tipo": "noticia",
       "categoria": "Política",
-      "manchete": "De fora do ajuste fiscal, emendas parlamentares devem crescer **R$ 7,8 bilhões em 2027**",
-      "subtitulo": "A primeira versão do relatório da Lei Orçamentária Anual de 2027",
-      "imagem": "https://s2-g1.glbimg.com/xIR2dRvmYTttgz4t4n9a8S8WZ38=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/u/3ja7BUQrKLJGTvzs6ryQ/globo-canal-4-20260505-2000-frame-150493.jpeg",
-      "fonte": "g1 Política",
+      "manchete": "Eunício Oliveira deixa trajetória de destaque **na política nacional**",
+      "subtitulo": "O deputado federal Eunício Lopes de Oliveira faleceu neste domingo (29), aos 74 anos",
+      "imagem": "https://www12.senado.leg.br/noticias/materias/2026/11/30/eunicio-oliveira-deixa-trajetoria-de-destaque-na-politica-nacional/pedro-franca.jpg",
+      "fonte": "Agência Senado",
       "data": "30/11/2026",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/30/de-fora-do-ajuste-fiscal-emendas-parlamentares-devem-crescer-r-78-bilhoes-em-2027.ghtml",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/eunicio-oliveira-deixa-trajetoria-de-destaque-na-politica-nacional",
       "materia": "",
       "slides": [
         {
           "titulo": "O que aconteceu",
           "topicos": [
-            "A primeira versão do relatório da Lei Orçamentária Anual de 2027, publicada em 26 de dezembro pelo senador Eduardo Braga, prevê **R$ 57,5 bilhões** para emendas parlamentares.",
-            "O montante representa um aumento de **R$ 7,8 bilhões** ou **15,7%** em relação aos **R$ 49,7 bilhões** previstos para 2026, superando em três vezes a inflação acumulada de **4,63%** pelo IPCA.",
-            "O projeto do ajuste fiscal aprovado pelo Congresso não incluiu corte no valor das emendas nem alterou suas regras de reajuste, que continuam crescendo acima da inflação."
+            "O deputado federal Eunício Lopes de Oliveira faleceu neste domingo (29), aos **74 anos**, após tratamento contra leucemia e mielodisplasia nos últimos meses.",
+            "A carreira política de Eunício começou em 1972 ao ingressar no MDB, e em 1998 ele foi eleito deputado federal pelo Ceará, sendo reeleito duas vezes consecutivas e depois senador em 2010 com **2,68 milhões** de votos."
           ]
         },
         {
           "titulo": "Mais detalhes",
           "topicos": [
-            "As emendas individuais somam **R$ 28,6 bilhões**, com previsão de **R$ 43,2 milhões** para cada deputado e **R$ 79,4 milhões** para cada senador em 2027.",
-            "As emendas de bancada saltarão de **R$ 11,2 bilhões** para **R$ 16,3 bilhões**, um avanço de **45,6%**, o que representa **R$ 602,7 milhões** para cada estado e o Distrito Federal.",
-            "O pacote fiscal prevê limitar o crescimento real das despesas públicas a **2%** ao ano a partir de 2027 por meio de contingenciamento, o que pode afetar a execução dos pagamentos pelo governo federal."
+            "Como presidente do Congresso Nacional durante o governo de Michel Temer (2017-2018), promulgou a EC 97/2017, que proibiu coligações partidárias proporcionais a partir de 2020, e conduziu a Reforma Trabalhista (Lei 13.467/2017).",
+            "Sua gestão no comando do Congresso coincidiu com a aprovação da LGPD, do Susp, da reforma do ensino médio, do Regime de Recuperação Fiscal e a liberação de saques do FGTS e PIS/Pasep."
+          ]
+        },
+        {
+          "titulo": "Contexto",
+          "topicos": [
+            "Na área social e municipalista, destacaram-se a destinação de **R$ 2 bilhões** aos municípios, medidas de combate à violência contra a mulher e a promulgação da EC 96/2017 sobre vaquejadas.",
+            "Eunício também foi autor da Emenda Constitucional 139, que tornou os tribunais de contas órgãos permanentes e essenciais, e da Lei 13.848 de 2019, que criou o novo marco legal das agências reguladoras."
           ]
         }
       ],
@@ -122,44 +122,43 @@
       "feed": false
     },
     {
-      "tipo": "noticia",
-      "categoria": "Economia",
-      "manchete": "13º salário: prazo para receber 1ª parcela ou parcela única **termina nesta segunda-feira**",
-      "subtitulo": "O prazo para o pagamento da primeira parcela ou da parcela única do 13º salário termina nesta segunda-feira (30)",
-      "imagem": "https://s2-g1.glbimg.com/uJ2nUmn-EoFRqLFYFvFONSEZJWg=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/B/a/B2CTBcTQ6pUVuBCqJikQ/dinheiro-salario-1-.jpg",
-      "fonte": "g1 Economia",
+      "tipo": "mundo",
+      "categoria": "Mundo",
+      "manchete": "Vendas no varejo dos EUA sobem **5,8%** na black friday de 2026, aponta indicador da Mastercard",
+      "subtitulo": "As vendas no varejo dos Estados Unidos, sem contar gasolina e carros",
+      "imagem": "https://mercadoeconsumo.com.br/wp-content/uploads/2025/11/BLACK_FRIDAY_ENVATO.jpg",
+      "fonte": "Mercado & Consumo",
       "data": "30/11/2026",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/30/13o-salario-prazo-para-receber.ghtml",
+      "link": "https://mercadoeconsumo.com.br/30/11/2026/black-friday/vendas-no-varejo-dos-eua-sobem-58-na-black-friday-de-2026-aponta-indicador-da-mastercard/",
       "materia": "",
       "slides": [
         {
           "titulo": "O que aconteceu",
           "topicos": [
-            "O prazo para o pagamento da primeira parcela ou da parcela única do 13º salário termina nesta segunda-feira (30), conforme a legislação brasileira.",
-            "Têm direito ao benefício os trabalhadores CLT (urbanos, rurais, domésticos e avulsos), temporários, além de aposentados e pensionistas do INSS, desde que tenham trabalhado ao menos 15 dias em um mês para contá-lo no cálculo."
+            "As vendas no varejo dos Estados Unidos, sem contar gasolina e carros, subiram **5,8%** na Black Friday de 2026 frente a 2025, conforme dados preliminares do Mastercard SpendingPulse divulgados em 29 de novembro.",
+            "O indicador do Mastercard abrange lojas físicas e virtuais com qualquer meio de pagamento, sem ajuste pela inflação, apontando alta de **13,4%** no e-commerce e de **3,8%** no comércio físico."
           ]
         },
         {
           "titulo": "Mais detalhes",
           "topicos": [
-            "A primeira parcela corresponde a **50%** do valor total e a segunda deve ser quitada até 18 de dezembro neste ano (antecipada do dia 20, que cai em um domingo), já com os descontos de INSS e Imposto de Renda.",
-            "Haverá mudanças na tributação do IR: trabalhadores com ganhos de até **R$ 5 mil** por mês terão isenção, e aqueles acima desse patamar poderão ter redução no desconto conforme a faixa salarial."
+            "O setor de eletrônicos e software nos EUA teve crescimento de **7,9%** ante o ano anterior, com picos de **37,9%** em 18 de novembro e **43,5%** em 19 de novembro devido ao lançamento de videogames como o GTA VI.",
+            "No Brasil, a Black Friday alcançou um recorde de **13,2 milhões** de transações físicas e online nas primeiras 12 horas de sexta-feira, 27 de novembro, segundo levantamento da Cielo."
           ]
         },
         {
           "titulo": "Contexto",
           "topicos": [
-            "O cálculo considera o salário bruto dividido por 12 e multiplicado pelos meses trabalhados, incluindo salário-base, adicionais e médias de horas extras e comissões, mas excluindo benefícios eventuais como vale-transporte.",
-            "Estagiários regidos pela Lei 11.788/2008, autônomos e prestadores PJ não recebem o 13º. Empregados demitidos sem justa causa ou que pediram demissão levam o proporcional, mas os demitidos por justa causa perdem o direito."
+            "O volume transacionado no Brasil entre meia-noite e meio-dia superou em **6,4%** o mesmo período de 2025, superando a projeção de que as compras seriam diluídas ao longo do mês e em datas promocionais."
           ]
         }
       ],
       "hashtags": [
         "#BomDiaVarejo",
-        "#economia",
-        "#varejo",
-        "#mercado",
-        "#negocios"
+        "#mundo",
+        "#economiaglobal",
+        "#noticias",
+        "#internacional"
       ],
       "feed": false
     }
