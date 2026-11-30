@@ -1,3 +1,167 @@
 {
-  "posts": []
+  "posts": [
+    {
+      "tipo": "noticia",
+      "categoria": "Varejo",
+      "manchete": "Vendas online na Black Friday crescem **3%** e movimentam R$ 5,45 bilhões, aponta Neotrust",
+      "subtitulo": "O comércio eletrônico brasileiro alcançou R$ 5,45 bilhões em faturamento na sexta-feira de Black Friday",
+      "imagem": "https://mercadoeconsumo.com.br/wp-content/uploads/2026/10/BLACK_FRIDAY-envatoblack-friday-Copy.gif",
+      "fonte": "Mercado & Consumo",
+      "data": "30/11/2026",
+      "link": "https://mercadoeconsumo.com.br/29/11/2026/black-friday/numero-de-pedidos-avancou-em-ritmo-superior-ao-do-faturamento-com-alta-de-105-para-1049-milhoes/",
+      "materia": "",
+      "slides": [
+        {
+          "titulo": "O que aconteceu",
+          "topicos": [
+            "O comércio eletrônico brasileiro alcançou **R$ 5,45 bilhões** em faturamento na sexta-feira de Black Friday, registrando um crescimento de **3%** em relação à edição de 2025, conforme dados da Neotrust.",
+            "O volume de pedidos subiu **10,5%** e chegou a **10,49 milhões**, enquanto o tíquete médio caiu **5,5%**, recuando de **R$ 549,83** para **R$ 519,79.**"
+          ]
+        },
+        {
+          "titulo": "Mais detalhes",
+          "topicos": [
+            "A soma de quinta e sexta-feira atingiu **R$ 8,39 bilhões** em vendas, o que representa uma alta de **7,2%** na comparação anual, com um total de **19 milhões** de pedidos, alta de **18,7%**. Isoladamente, a quinta-feira registrou faturamento de **R$ 2,94 bilhões**, avanço de **16,1%**.",
+            "A categoria de eletrodomésticos liderou o faturamento da sexta-feira com **R$ 794,1 milhões** (+**6,1%**), seguida por telefonia com **R$ 451,8 milhões** (+**4,7%**) e moda e acessórios com **R$ 414,8 milhões** (+**2,4%**)."
+          ]
+        },
+        {
+          "titulo": "Contexto",
+          "topicos": [
+            "O setor de beleza e perfumaria foi o que mais alavancou o crescimento na data, com alta de **21,2%** e faturamento de **R$ 293,2 milhões**, enquanto eletrônicos (-**18,4%**), informática (-**13,9%**) e games (-**1,2%**) registraram quedas.",
+            "O período da noite concentrou **35,6%** das vendas da sexta-feira, totalizando **R$ 1,94 bilhão** (alta de **7,1%**), com pico de faturamento entre 19h e 19h59, quando o setor movimentou **R$ 357,7 milhões** (+**12,7%**)."
+          ]
+        }
+      ],
+      "hashtags": [
+        "#BomDiaVarejo",
+        "#varejo",
+        "#supermercado",
+        "#atacarejo",
+        "#varejoalimentar"
+      ],
+      "feed": true
+    },
+    {
+      "tipo": "mundo",
+      "categoria": "Mundo",
+      "manchete": "As razões para a vitória da direita na Espanha — e o que pode mudar com a entrada da direita **radical no governo**",
+      "subtitulo": "Nas eleições da Espanha com mais de 99% dos votos apurados",
+      "imagem": "https://s2-g1.glbimg.com/llWI0flEA_WCHs48muiHPqNQ2GY=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/L/QceCdGR0aKeAIdP08ilw/design-sem-nome-2026-11-30t071513.884.jpg",
+      "fonte": "g1 Mundo",
+      "data": "30/11/2026",
+      "link": "https://g1.globo.com/mundo/noticia/2026/11/30/as-razoes-para-a-vitoria-da-direita-na-espanha-e-o-que-pode-mudar-com-a-entrada-da-direita-radical-no-governo.ghtml",
+      "materia": "",
+      "slides": [
+        {
+          "titulo": "O que aconteceu",
+          "topicos": [
+            "Nas eleições da Espanha com mais de **99%** dos votos apurados, o conservador Partido Popular (PP) obteve **32%** dos votos e 132 cadeiras, enquanto o PSOE conquistou **28%** e 116 assentos.",
+            "O Vox, partido de extrema direita liderado por Santiago Abascal, alcançou **16%** dos votos e 52 cadeiras, tornando-se essencial para formar governo, já que o PP não obteve maioria absoluta no Congresso.",
+            "Para governar, o candidato indicado pelo rei precisa receber pelo menos 176 votos de deputados em uma primeira votação ou maioria simples em segundo turno realizado 48 horas depois."
+          ]
+        },
+        {
+          "titulo": "Mais detalhes",
+          "topicos": [
+            "O governo de Pedro Sánchez sofreu forte desgaste devido a casos de corrupção envolvendo aliados próximos, à crise migratória em Ceuta e a falhas na gestão ferroviária que deixaram 115 mortos.",
+            "O PP prometeu reduzir impostos, reformar o imposto de renda com isenções para jovens de 18 a **35 anos** no primeiro ano de trabalho e facilitar a construção de **1 milhão** de moradias em **4 anos**."
+          ]
+        },
+        {
+          "titulo": "Contexto",
+          "topicos": [
+            "PP e Vox planejam endurecer o controle de fronteiras, proibir regularizações em massa de imigrantes ilegais, revogar a Lei da Habitação de 2023 e eliminar o cronograma de fechamento de usinas nucleares."
+          ]
+        }
+      ],
+      "hashtags": [
+        "#BomDiaVarejo",
+        "#mundo",
+        "#economiaglobal",
+        "#noticias",
+        "#internacional"
+      ],
+      "feed": false
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Política",
+      "manchete": "De fora do ajuste fiscal, emendas parlamentares devem crescer **R$ 7,8 bilhões em 2027**",
+      "subtitulo": "A primeira versão do relatório da Lei Orçamentária Anual de 2027",
+      "imagem": "https://s2-g1.glbimg.com/xIR2dRvmYTttgz4t4n9a8S8WZ38=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/u/3ja7BUQrKLJGTvzs6ryQ/globo-canal-4-20260505-2000-frame-150493.jpeg",
+      "fonte": "g1 Política",
+      "data": "30/11/2026",
+      "link": "https://g1.globo.com/politica/noticia/2026/11/30/de-fora-do-ajuste-fiscal-emendas-parlamentares-devem-crescer-r-78-bilhoes-em-2027.ghtml",
+      "materia": "",
+      "slides": [
+        {
+          "titulo": "O que aconteceu",
+          "topicos": [
+            "A primeira versão do relatório da Lei Orçamentária Anual de 2027, publicada em 26 de dezembro pelo senador Eduardo Braga, prevê **R$ 57,5 bilhões** para emendas parlamentares.",
+            "O montante representa um aumento de **R$ 7,8 bilhões** ou **15,7%** em relação aos **R$ 49,7 bilhões** previstos para 2026, superando em três vezes a inflação acumulada de **4,63%** pelo IPCA.",
+            "O projeto do ajuste fiscal aprovado pelo Congresso não incluiu corte no valor das emendas nem alterou suas regras de reajuste, que continuam crescendo acima da inflação."
+          ]
+        },
+        {
+          "titulo": "Mais detalhes",
+          "topicos": [
+            "As emendas individuais somam **R$ 28,6 bilhões**, com previsão de **R$ 43,2 milhões** para cada deputado e **R$ 79,4 milhões** para cada senador em 2027.",
+            "As emendas de bancada saltarão de **R$ 11,2 bilhões** para **R$ 16,3 bilhões**, um avanço de **45,6%**, o que representa **R$ 602,7 milhões** para cada estado e o Distrito Federal.",
+            "O pacote fiscal prevê limitar o crescimento real das despesas públicas a **2%** ao ano a partir de 2027 por meio de contingenciamento, o que pode afetar a execução dos pagamentos pelo governo federal."
+          ]
+        }
+      ],
+      "hashtags": [
+        "#BomDiaVarejo",
+        "#politica",
+        "#economia",
+        "#brasil",
+        "#noticias"
+      ],
+      "feed": false
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Economia",
+      "manchete": "13º salário: prazo para receber 1ª parcela ou parcela única **termina nesta segunda-feira**",
+      "subtitulo": "O prazo para o pagamento da primeira parcela ou da parcela única do 13º salário termina nesta segunda-feira (30)",
+      "imagem": "https://s2-g1.glbimg.com/uJ2nUmn-EoFRqLFYFvFONSEZJWg=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/B/a/B2CTBcTQ6pUVuBCqJikQ/dinheiro-salario-1-.jpg",
+      "fonte": "g1 Economia",
+      "data": "30/11/2026",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/30/13o-salario-prazo-para-receber.ghtml",
+      "materia": "",
+      "slides": [
+        {
+          "titulo": "O que aconteceu",
+          "topicos": [
+            "O prazo para o pagamento da primeira parcela ou da parcela única do 13º salário termina nesta segunda-feira (30), conforme a legislação brasileira.",
+            "Têm direito ao benefício os trabalhadores CLT (urbanos, rurais, domésticos e avulsos), temporários, além de aposentados e pensionistas do INSS, desde que tenham trabalhado ao menos 15 dias em um mês para contá-lo no cálculo."
+          ]
+        },
+        {
+          "titulo": "Mais detalhes",
+          "topicos": [
+            "A primeira parcela corresponde a **50%** do valor total e a segunda deve ser quitada até 18 de dezembro neste ano (antecipada do dia 20, que cai em um domingo), já com os descontos de INSS e Imposto de Renda.",
+            "Haverá mudanças na tributação do IR: trabalhadores com ganhos de até **R$ 5 mil** por mês terão isenção, e aqueles acima desse patamar poderão ter redução no desconto conforme a faixa salarial."
+          ]
+        },
+        {
+          "titulo": "Contexto",
+          "topicos": [
+            "O cálculo considera o salário bruto dividido por 12 e multiplicado pelos meses trabalhados, incluindo salário-base, adicionais e médias de horas extras e comissões, mas excluindo benefícios eventuais como vale-transporte.",
+            "Estagiários regidos pela Lei 11.788/2008, autônomos e prestadores PJ não recebem o 13º. Empregados demitidos sem justa causa ou que pediram demissão levam o proporcional, mas os demitidos por justa causa perdem o direito."
+          ]
+        }
+      ],
+      "hashtags": [
+        "#BomDiaVarejo",
+        "#economia",
+        "#varejo",
+        "#mercado",
+        "#negocios"
+      ],
+      "feed": false
+    }
+  ]
 }
