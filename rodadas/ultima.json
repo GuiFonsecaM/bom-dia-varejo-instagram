@@ -2,84 +2,6 @@
   "posts": [
     {
       "tipo": "noticia",
-      "categoria": "Varejo",
-      "manchete": "Malwee inaugura espaço que integra loja e escritório **em São Paulo**",
-      "subtitulo": "O Grupo Malwee inaugurou a Casa Malwee nesta terça-feira, 1º, na Rua Augusta, em São Paulo, perto da Oscar Freire",
-      "imagem": "https://mercadoeconsumo.com.br/wp-content/uploads/2026/12/casa-malwee-divulg-2.webp",
-      "fonte": "Mercado & Consumo",
-      "data": "01/12/2026",
-      "link": "https://mercadoeconsumo.com.br/01/12/2026/noticias-varejo/malwee-inaugura-espaco-que-integra-loja-e-escritorio-em-sao-paulo/",
-      "materia": "",
-      "slides": [
-        {
-          "titulo": "O que aconteceu",
-          "topicos": [
-            "O Grupo Malwee inaugurou a Casa Malwee nesta terça-feira, 1º, na Rua Augusta, em São Paulo, perto da Oscar Freire, unindo loja e escritório no mesmo local.",
-            "O novo espaço abriga as equipes de e-commerce, CRM e marketing, funcionando como um ambiente de testes para inovações e estratégias voltadas ao varejo e ao consumidor.",
-            "Os aprendizados obtidos na operação serão compartilhados com a rede, que possui mais de **200 lojas** franqueadas e licenciadas, além de **18 mil** pontos multimarcas."
-          ]
-        },
-        {
-          "titulo": "Mais detalhes",
-          "topicos": [
-            "A integração digital inclui atendimento de vendedores via WhatsApp com agendas de relacionamento, enquanto a retirada de pedidos do site começará em janeiro.",
-            "O público encontra roupas das marcas Malwee, Carinhoso, Enfim, Basicamente e basico.com, além de itens de moda circular e informações sobre sustentabilidade.",
-            "Para celebrar a abertura, a loja concederá um desconto de **R$ 100** para os 100 primeiros clientes que realizarem compras acima desse valor."
-          ]
-        }
-      ],
-      "hashtags": [
-        "#BomDiaVarejo",
-        "#varejo",
-        "#supermercado",
-        "#atacarejo",
-        "#varejoalimentar"
-      ],
-      "feed": true
-    },
-    {
-      "tipo": "mundo",
-      "categoria": "Mundo",
-      "manchete": "Liberais flexibilizam 'cordão sanitário' contra ultradireita e reacendem **debate na Alemanha**",
-      "subtitulo": "",
-      "imagem": "https://s2-g1.glbimg.com/H_Cm5kSGdhyN5Q-it_1NGaOAd_M=/5900x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/7/OQwXqHSZGhVhC7uL8taQ/2026-09-05t140822z-426412684-rc21dnasrru7-rtrmadp-3-germany-election-saxony-anhalt-afd-rally.jpg",
-      "fonte": "g1 Mundo",
-      "data": "01/12/2026",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/01/liberais-flexibilizam-cordao-sanitario-contra-ultradireita-e-reacendem-debate-na-alemanha.ghtml",
-      "materia": "",
-      "slides": [
-        {
-          "titulo": "O que aconteceu",
-          "topicos": [
-            "O Partido Liberal Democrático (FDP) da Alemanha revisou uma diretriz interna de 2020 e deixou de proibir expressamente que suas propostas recebam votos da legenda de ultradireita Alternativa para a Alemanha (AfD).",
-            "A nova orientação determina que os parlamentares votem com base no mérito de cada pauta, sem importar quais legendas apoiam ou rejeitam a medida, embora a sigla mantenha a proibição de acordos ou coalizões formais com extremistas."
-          ]
-        },
-        {
-          "titulo": "Mais detalhes",
-          "topicos": [
-            "A decisão gerou debates e foi vista por críticos como uma flexibilização do \"cordão sanitário\", estratégia dos partidos tradicionais para isolar a AfD e impedir sua influência institucional.",
-            "A centro-esquerda criticou a medida, com o ex-ministro Karl Lauterbach (SPD) acusando os liberais de buscarem relevância, enquanto a cúpula do FDP negou aproximação e reafirmou que a AfD continua sendo uma adversária."
-          ]
-        },
-        {
-          "titulo": "Contexto",
-          "topicos": [
-            "A mudança acontece em um momento de crise para o FDP, que ficou fora do Bundestag após falhar em atingir o mínimo de votos nas eleições seguintes ao colapso da coalizão de Olaf Scholz."
-          ]
-        }
-      ],
-      "hashtags": [
-        "#BomDiaVarejo",
-        "#mundo",
-        "#economiaglobal",
-        "#noticias",
-        "#internacional"
-      ],
-      "feed": false
-    },
-    {
-      "tipo": "noticia",
       "categoria": "Política",
       "manchete": "PIB da Itália cresce **0,1% no 3º trimestre de 2026**",
       "subtitulo": "",
@@ -112,43 +34,7 @@
         "#brasil",
         "#noticias"
       ],
-      "feed": false
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Economia",
-      "manchete": "Bolsa Família 2026: **veja calendário de pagamentos em dezembro**",
-      "subtitulo": "",
-      "imagem": "https://s2-g1.glbimg.com/tADsf5NpPVjAtsw-NDLpjYkK3W8=/5760x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/X/p/m9WC1JRNGCSTELVKKrBA/fta20240801129.jpg",
-      "fonte": "g1 Economia",
-      "data": "01/12/2026",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/01/bolsa-familia-2026-veja-calendario-de-pagamentos-em-dezembro.ghtml",
-      "materia": "",
-      "slides": [
-        {
-          "titulo": "O que aconteceu",
-          "topicos": [
-            "O governo federal elevou o piso do Bolsa Família de **R$ 600** para **R$ 691** e aumentou os benefícios complementares em medida anunciada em 17 de setembro de 2026.",
-            "O Benefício de Renda de Cidadania passou de **R$ 142** para **R$ 164** por integrante, enquanto o adicional por criança de até **6 anos** subiu de **R$ 150** para **R$ 173.**",
-            "O adicional para gestantes, bebês de até **6 meses** e crianças ou adolescentes de 7 a **17 anos** subiu de **R$ 50** para **R$ 58.**"
-          ]
-        },
-        {
-          "titulo": "Mais detalhes",
-          "topicos": [
-            "Para receber, a renda familiar mensal por pessoa deve ser de até **R$ 218,** além de cumprir exigências de saúde e educação.",
-            "Os pagamentos de dezembro de 2026 foram antecipados e concentrados em três dias: 10/12 para NIS final 1, 11/12 para NIS final 2 e 14/12 para finais de 3 a 0."
-          ]
-        }
-      ],
-      "hashtags": [
-        "#BomDiaVarejo",
-        "#economia",
-        "#varejo",
-        "#mercado",
-        "#negocios"
-      ],
-      "feed": false
+      "feed": true
     }
   ]
 }
