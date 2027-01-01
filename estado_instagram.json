@@ -1975,7 +1975,33 @@
   "g1.globo.com/politica/noticia/2026/12/31/fux-propoe-acabar-com-turmas-do-stf-limitar-decisoes-individuais-de-ministros-e-mudanca-nas-regras-de-julgamentos.ghtml",
   "poder360.com.br/poder-brasil/site-e-app-da-caixa-tem-instabilidade-nas-apostas-da-mega-da-virada",
   "mercadoeconsumo.com.br/31/12/2026/economia/anvisa-libera-detergentes-e-desinfetantes-ype-fabricados-em-2025",
-  "mercadoeconsumo.com.br/31/12/2026/sustentabilidade/governo-anuncia-r-100-milhoes-para-combate-a-queimadas-no-para"
+  "mercadoeconsumo.com.br/31/12/2026/sustentabilidade/governo-anuncia-r-100-milhoes-para-combate-a-queimadas-no-para",
+  "mercadoeconsumo.com.br/01/01/2027/servicos/clickbus-passa-a-oferecer-parcelamento-via-pix-em-parceria-com-a-pagaleve",
+  "g1.globo.com/mundo/noticia/2027/01/01/ano-de-eleicoes-decisivas-pode-ter-profundo-impacto-na-uniao-europeia.ghtml",
+  "g1.globo.com/mundo/noticia/2027/01/01/raul-castro-afirma-que-cuba-vencera-todos-os-obstaculos-em-sua-primeira-mensagem-apos-ataque-dos-eua.ghtml",
+  "g1.globo.com/mundo/noticia/2027/01/01/por-que-trump-assinou-lei-que-proibe-venda-de-carros-chineses-nos-eua-ate-2042.ghtml",
+  "mercadoeconsumo.com.br/01/01/2027/nrf-retails-big-show/new-york-or-nowhere-abre-unidade-tres-vezes-maior-no-rockefeller-center",
+  "g1.globo.com/loterias/noticia/2026/12/31/mega-da-virada-2026-prazo-para-apostas-regulares-ja-acabou-boloes-vao-ate-as-9h-de-sexta.ghtml",
+  "poder360.com.br/poder-internacional/ataques-de-israel-matam-12-em-gaza-no-ultimo-dia-de-2026",
+  "bbc.com/portuguese/articles/cmgjj82nz1wyo",
+  "infomoney.com.br/onde-investir/mega-da-virada-2026-quanto-rende-premio-bilionario-simulacao",
+  "poder360.com.br/poder-brasil/resultado-da-mega-da-virada-saiba-quais-foram-os-numeros-sorteados-2",
+  "bbc.com/portuguese/articles/cmn00g1g9g2do",
+  "poder360.com.br/poder-brasil/copacabana-reune-26-milhoes-para-show-e-12-minutos-de-queima-de-fogos",
+  "poder360.com.br/poder-china/china-diz-que-retaliara-eua-apos-proibicao-de-carros-chineses",
+  "poder360.com.br/poder-brasil/celina-leao-exonera-todos-os-trabalhadores-comissionados-do-df",
+  "poder360.com.br/poder-governo/lula-podera-indicar-56-dos-diretores-de-agencias-reguladoras-em-2027",
+  "poder360.com.br/poder-congresso/resgate-as-renovaveis-discutido-no-congresso-enfrenta-resistencia",
+  "poder360.com.br/poder-brasil/calor-e-risco-de-tempestades-no-sul-e-sudeste-marcam-1o-dia-do-ano",
+  "bbc.com/portuguese/articles/cqy775d25yy6o",
+  "bbc.com/portuguese/articles/cqdrrgmjnk82o",
+  "poder360.com.br/poder-brasil/temporais-afetaram-mais-de-880-mil-pessoas-diz-defesa-civil-do-rs",
+  "g1.globo.com/mundo/noticia/2027/01/01/equipes-de-resgate-buscam-sobreviventes-avalanche-himalaia-caxemira.ghtml",
+  "g1.globo.com/mundo/ao-vivo/ano-novo-2027.ghtml",
+  "moneytimes.com.br/novo-salario-minimo-ja-esta-valendo-veja-valor-do-reajuste-mlem",
+  "g1.globo.com/carros/noticia/2027/01/01/ipva-2027-calendario.ghtml",
+  "g1.globo.com/economia/noticia/2027/01/01/calendario-bpcloas-janeiro-2027-veja-datas-de-pagamento.ghtml",
+  "g1.globo.com/mundo/noticia/2026/12/31/trump-nomeia-lee-zeldin-como-embaixador-interino-dos-eua-na-onu.ghtml"
  ],
  "postados": [
   {
@@ -3589,6 +3615,27 @@
    "categoria": "Política",
    "titulo": "Renda fixa lidera investimentos em 2026 e bitcoin fica em último",
    "em": "2027-01-01 09:00",
+   "feed": false
+  },
+  {
+   "chave": "mercadoeconsumo.com.br/01/01/2027/servicos/clickbus-passa-a-oferecer-parcelamento-via-pix-em-parceria-com-a-pagaleve",
+   "categoria": "Varejo",
+   "titulo": "ClickBus passa a oferecer parcelamento via Pix em parceria com a Pagaleve",
+   "em": "2027-01-01 13:00",
+   "feed": true
+  },
+  {
+   "chave": "g1.globo.com/mundo/noticia/2027/01/01/ano-de-eleicoes-decisivas-pode-ter-profundo-impacto-na-uniao-europeia.ghtml",
+   "categoria": "Mundo",
+   "titulo": "Ano de eleições decisivas pode ter profundo impacto na União Europeia",
+   "em": "2027-01-01 13:00",
+   "feed": false
+  },
+  {
+   "chave": "g1.globo.com/loterias/noticia/2026/12/31/mega-da-virada-2026-prazo-para-apostas-regulares-ja-acabou-boloes-vao-ate-as-9h-de-sexta.ghtml",
+   "categoria": "Economia",
+   "titulo": "Mega da Virada 2026: prazo para apostas regulares já acabou; bolões vão até as 9h",
+   "em": "2027-01-01 13:00",
    "feed": false
   }
  ]

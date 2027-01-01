@@ -3,33 +3,27 @@
     {
       "tipo": "noticia",
       "categoria": "Varejo",
-      "manchete": "Varejistas devem moderar expansão em 2027; veja análise de Assaí, Renner, **RD e Vivara**",
-      "subtitulo": "Devido ao endividamento das famílias e aos altos custos do crédito",
-      "imagem": "https://mercadoeconsumo.com.br/wp-content/uploads/2027/01/analise-varejistas-BTG-_mercadoeconsumo2026_chatgpt.png",
+      "manchete": "ClickBus passa a oferecer parcelamento via Pix em parceria **com a Pagaleve**",
+      "subtitulo": "A ClickBus passou a disponibilizar o parcelamento de passagens de ônibus via Pix em seu site e aplicativo",
+      "imagem": "https://mercadoeconsumo.com.br/wp-content/uploads/2026/12/clickbus_mercadoconsumo2026_divulgacao.webp",
       "fonte": "Mercado & Consumo",
       "data": "01/01/2027",
-      "link": "https://mercadoeconsumo.com.br/01/01/2027/mc-capital/varejistas-devem-moderar-expansao-em-2027-veja-analise-de-assai-renner-smartfit-rd-e-vivara/",
+      "link": "https://mercadoeconsumo.com.br/01/01/2027/servicos/clickbus-passa-a-oferecer-parcelamento-via-pix-em-parceria-com-a-pagaleve/",
       "materia": "",
       "slides": [
         {
           "titulo": "O que aconteceu",
           "topicos": [
-            "Devido ao endividamento das famílias e aos altos custos do crédito, analistas do BTG Pactual apontam que varejistas brasileiras devem adotar maior cautela na expansão e alocação de capital em 2027, conforme relatório divulgado em 28 de dezembro de 2026.",
-            "A Lojas Renner planeja uma estratégia disciplinada com inaugurações em 2027 iguais ou inferiores às de 2026, projetando uma queda de **3%** nas vendas mesmas lojas no quarto trimestre devido a estoques elevados e forte concorrência."
+            "A ClickBus passou a disponibilizar o parcelamento de passagens de ônibus via Pix em seu site e aplicativo, por meio de uma parceria com a Pagaleve.",
+            "A nova modalidade permite dividir o pagamento sem comprometer o limite do cartão de crédito, visando atrair clientes que ainda compram em guichês físicos.",
+            "A novidade foi lançada durante a alta temporada do setor, período que vai da Black Friday ao Carnaval e na qual a empresa projeta um crescimento de cerca de **30%** nas vendas."
           ]
         },
         {
           "titulo": "Mais detalhes",
           "topicos": [
-            "O Assaí manteve estabilidade operacional no quarto trimestre de 2026, com tíquete médio crescendo cerca de **5%** e alta projetada de **4,5%** nas vendas mesmas lojas, embora o caixa possa sofrer pressão pelo aumento de estoques e recebíveis.",
-            "A RD Saúde deve fechar o quarto trimestre de 2026 com alta de aproximadamente **12%** na receita, com os remédios da classe GLP-1 respondendo por cerca de **12%** das vendas e expansão de **0,1 ponto percentual** na margem Ebitda."
-          ]
-        },
-        {
-          "titulo": "Contexto",
-          "topicos": [
-            "A Vivara projeta crescimento de receita de um dígito baixo para o quarto trimestre de 2026 e Ebitda impactado por cerca de **R$ 23 milhões** em itens não recorrentes, mas pode terminar o ano com caixa líquido devido à redução de estoques.",
-            "A Smart Fit deve registrar alta de **26%** na receita consolidada do quarto trimestre de 2026 e margem Ebitda de **32,2%**, impulsionada por sua internacionalização, com cerca de dois terços do Ebitda gerados fora do Brasil."
+            "O sistema da Pagaleve emprega inteligência artificial para avaliar mais de 100 variáveis em até três segundos, realizando uma análise de risco a cada transação.",
+            "A tecnologia dispensa o histórico de crédito tradicional e atende consumidores com restrições ou limites reduzidos, ampliando o alcance da fintech no setor de viagens."
           ]
         }
       ],
@@ -43,81 +37,35 @@
       "feed": true
     },
     {
-      "tipo": "noticia",
-      "categoria": "Economia",
-      "manchete": "MEI 2027: entenda perdão de dívidas, aumento do teto, concessão de **R$ 5 mil**, tributos e contribuição maior",
-      "subtitulo": "",
-      "imagem": "https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/T/g/QjVMvyQsWQ0k1qLtM09A/closeup-accountant-hands-counting-calculator.jpg",
-      "fonte": "g1 Economia",
-      "data": "01/01/2027",
-      "link": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/mei-2027-dividas-teto-pix-contribuicao.ghtml",
-      "materia": "",
-      "slides": [
-        {
-          "titulo": "O que aconteceu",
-          "topicos": [
-            "A partir de 2027, o teto de faturamento do MEI será ampliado de forma gradual para **R$ 110 mil** e passará a **R$ 140 mil** em 2028, substituindo o antigo limite de **R$ 80 mil** em vigor desde 2018.",
-            "A contribuição mensal do INSS subirá para **R$ 87,15** para o MEI em geral e **R$ 209,16** para o caminhoneiro, com novos valores totais na guia que incluem **R$ 1** de ICMS ou ISS e mais **R$ 1** da Reforma Tributária."
-          ]
-        },
-        {
-          "titulo": "Mais detalhes",
-          "topicos": [
-            "As novas guias unificadas valerão para janeiro de 2027 com vencimento até 22 de fevereiro, variando entre **R$ 89,15** e **R$ 94,15** para o comércio e serviços, e de **R$ 211,16** a **R$ 216,16** para transportadores.",
-            "O governo concederá até **R$ 5 mil** para microempreendedores investirem em ferramentas, insumos e estrutura, com prioridade para mulheres que faturam até **R$ 40,5 mil** e apoio do Sebrae nas seleções."
-          ]
-        },
-        {
-          "titulo": "Contexto",
-          "topicos": [
-            "Haverá perdão automático de dívidas previdenciárias federais vencidas até 13 de outubro de 2026, exigindo o pagamento em dia das contribuições de janeiro a junho de 2027 para não perder o benefício.",
-            "A Reforma Tributária introduz a CBS e o IBS na guia mensal do MEI a partir de 2027, integrando o novo sistema de impostos cuja substituição total dos tributos antigos será concluída em 2033."
-          ]
-        }
-      ],
-      "hashtags": [
-        "#BomDiaVarejo",
-        "#economia",
-        "#varejo",
-        "#mercado",
-        "#negocios"
-      ],
-      "feed": false
-    },
-    {
       "tipo": "mundo",
       "categoria": "Mundo",
-      "manchete": "Reino Unido é o primeiro país da Europa a proibir venda de cigarros para **as novas gerações**",
-      "subtitulo": "O Reino Unido proibiu a venda de cigarros e tabaco para qualquer pessoa nascida a partir de 1º de janeiro de 2009",
-      "imagem": "https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/a/3/02XcQ0TjipnvTxqLAYHw/foto-1-projeto-facu.jpg",
+      "manchete": "Ano de eleições decisivas pode ter profundo impacto **na União Europeia**",
+      "subtitulo": "",
+      "imagem": "https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/p/Bzb8ySRw6iSIzLlm7tlQ/afp-20261206-d9n36vx-v1-highres-italypoliticspartiesatreju.jpg",
       "fonte": "g1 Mundo",
       "data": "01/01/2027",
-      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/reino-unido-proibe-venda-de-cigarros.ghtml",
+      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/ano-de-eleicoes-decisivas-pode-ter-profundo-impacto-na-uniao-europeia.ghtml",
       "materia": "",
       "slides": [
         {
           "titulo": "O que aconteceu",
           "topicos": [
-            "O Reino Unido proibiu a venda de cigarros e tabaco para qualquer pessoa nascida a partir de 1º de janeiro de 2009, mesmo após atingirem a maioridade, a partir desta sexta-feira (1º). A medida faz da nação a primeira da Europa e a segunda no mundo a adotar tal restrição, após as Maldivas em novembro de 2025."
+            "A União Europeia enfrenta um ciclo de eleições decisivas que podem alterar a configuração de poder e paralisar o processo decisório do bloco, impulsionadas pela ascensão de forças eurocéticas.",
+            "A OCDE prevê um crescimento econômico de apenas **1,1%** na zona do euro em 2027, mantendo um patamar lento e com países registrando crescimento zero, segundo analistas da Amundi."
           ]
         },
         {
           "titulo": "Mais detalhes",
           "topicos": [
-            "A Lei do Tabaco e dos Cigarros Eletrônicos, aprovada pelo Parlamento britânico em abril de 2026, cria um aumento anual de um ano na idade mínima de compra. Com isso, quem completa **18 anos** a partir desta sexta-feira jamais poderá adquirir o produto de forma legal.",
-            "Nascidos até 31 de dezembro de 2008 seguem com o direito de compra vitalício, enquanto os nascidos a partir de 1º de janeiro de 2009 enfrentam a proibição perpétua. O ato de fumar permanece permitido, e a restrição recai estritamente sobre a comercialização dos itens."
+            "Na Espanha, uma eleição antecipada em novembro de 2026 encerrou oito anos de governo do premiê Pedro Sánchez, abrindo caminho para o conservador Alberto Núñez Feijóo negociar governo com o partido de ultradireita Vox.",
+            "A eleição presidencial francesa, marcada para abril e maio de 2027, coloca a líder da ultradireita Marine Le Pen à frente nas pesquisas, em um país tecnicamente em recessão e com déficit orçamentário superior a **5%** do PIB."
           ]
         },
         {
           "titulo": "Contexto",
           "topicos": [
-            "A proibição geracional não atinge os cigarros eletrônicos, cujos compradores devem ter no mínimo **18 anos**, embora a lei imponha outras limitações de publicidade e venda aos vapes. O governo britânico aponta que o tabaco causa cerca de **75 mil** mortes anuais no país e que 360 jovens de 18 a **25 anos** iniciam o vício diariamente."
-          ]
-        },
-        {
-          "titulo": "O que vem agora",
-          "topicos": [
-            "Comerciantes precisarão verificar o ano de nascimento dos clientes para cumprir a norma, o que gera alertas do setor sobre riscos de contrabando e dificuldades na fiscalização. Comerciantes na Inglaterra que violarem a regra arcam com multa imediata de 200 libras (aproximadamente **R$ 1,4 mil**)…"
+            "Marine Le Pen prometeu reduzir a Comissão Europeia a um secretariado, cortar a contribuição francesa ao orçamento da UE, engavetar ampliações do bloco e interromper o financiamento à Ucrânia.",
+            "Outros países europeus como Itália, Polônia, Grécia, Alemanha, Estônia, Finlândia e Eslováquia também passam por disputas eleitorais estaduais ou parlamentares capazes de impactar a unidade e as políticas futuras do bloco."
           ]
         }
       ],
@@ -133,33 +81,28 @@
     {
       "tipo": "noticia",
       "categoria": "Política",
-      "manchete": "Renda fixa lidera investimentos em 2026 e bitcoin **fica em último**",
-      "subtitulo": "A renda fixa liderou os investimentos em 2026, com o Tesouro IPCA+ 2029 avançando 15,38%",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/indicadores-do-mercado-31-dez-2026.png",
+      "manchete": "Salário mínimo de **R$ 1.743** entra em vigor nesta 6ª feira",
+      "subtitulo": "O novo salário mínimo nacional de R$ 1.743 entra em vigor nesta sexta-feira (1º.jan.2027)",
+      "imagem": "https://static.poder360.com.br/uploads/2027/01/salario-minimo-acrescimo-122-2027-14-dez-2026-capa.jpg",
       "fonte": "Poder360",
       "data": "01/01/2027",
-      "link": "https://www.poder360.com.br/poder-economia/renda-fixa-lidera-investimentos-em-2026-e-bitcoin-fica-em-ultimo/",
+      "link": "https://www.poder360.com.br/poder-economia/salario-minimo-de-r-1-743-entra-em-vigor-nesta-6a-feira/",
       "materia": "",
       "slides": [
         {
           "titulo": "O que aconteceu",
           "topicos": [
-            "A renda fixa liderou os investimentos em 2026, com o Tesouro IPCA+ 2029 avançando **15,38%**, o Tesouro Selic 2029 subindo **14,16%** e o CDI acumulando **13,92%**. O levantamento da consultoria Elos Ayta analisou 13 indicadores, apontando 8 desempenhos positivos e 5 negativos no ano.",
-            "O bitcoin registrou o pior desempenho de 2026 com uma retração de **42,17%**, seguido pelas quedas do ouro em **19,46%**, das Small Caps em **12,52%**, do euro Ptax em **6,81%** e do IFIX em **3,97%**. A criptomoeda também amargou a pior baixa mensal em dezembro, ao recuar **17,87%**."
+            "O novo salário mínimo nacional de **R$ 1.743** entra em vigor nesta sexta-feira (1º.jan.2027), conforme decreto publicado em 23 de dezembro.",
+            "O valor representa um acréscimo de **R$ 122** ou **7,5%** frente aos **R$ 1.621** vigentes em 2026, com pagamento geral percebido em fevereiro.",
+            "O valor diário do piso passa a ser de **R$ 58,10,** com hora a **R$ 8,30** (42h semanais) e **R$ 8,72** (40h semanais a partir de 16.dez.2027)."
           ]
         },
         {
           "titulo": "Mais detalhes",
           "topicos": [
-            "A prévia da inflação oficial, medida pelo IPCA-15, acumulou alta de **5,08%** em 2026, sendo superada pelos investimentos em renda fixa. O CDI superou o índice inflacionário em **8,84 pontos percentuais**, enquanto a caderneta de poupança rendeu **8,29%**.",
-            "O CDI encabeçou o ranking geral da Elos Ayta, acompanhado pelo IMA-Geral com **13,77%** e pelo BDRX com **10,77%**. A caderneta de poupança superou a renda variável interna, visto que o Ibovespa subiu apenas **4,33%** e o IDIV avançou **3,08%**."
-          ]
-        },
-        {
-          "titulo": "Contexto",
-          "topicos": [
-            "Em dezembro de 2026, o dólar comercial liderou com alta de **2,91%**, seguido pelo dólar turismo com **2,22%** e pelo BDRX com **2,14%**. No mesmo mês, o CDI rendeu **1,02%** e a poupança subiu **0,67%**, igualando-se ao IPCA-15 do período.",
-            "A renda variável sofreu uma reviravolta no último trimestre de 2026, após o Ibovespa acumular **15,65%** de alta até setembro e o IDIV registrar **13,20%**. As quedas de **9,79%** e **8,94%** no 4º trimestre eliminaram os ganhos e impulsionaram a renda fixa."
+            "O cálculo soma a inflação pelo INPC de dezembro de 2025 a novembro de 2026 (**4,89%**) ao ganho real do PIB de 2025 (**2,5%**).",
+            "O ganho real é limitado a **2,5%** ao ano desde 2025, conforme regras fiscais aprovadas pelo Congresso em dezembro de 2024.",
+            "A alteração afeta aposentadorias e pensões do INSS, BPC, seguro-desemprego, abono do PIS/Pasep e a contribuição mensal dos MEIs."
           ]
         }
       ],
@@ -169,6 +112,43 @@
         "#economia",
         "#brasil",
         "#noticias"
+      ],
+      "feed": false
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Economia",
+      "manchete": "Mega da Virada 2026: prazo para apostas regulares já acabou; bolões vão **até as 9h**",
+      "subtitulo": "As apostas regulares para a Mega da Virada de 2026 encerraram-se às 22h de quinta-feira (31)",
+      "imagem": "https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/9/S/A5AOnATE6jezZxqu4YbQ/midia-de-distribuicao-g1-2025-12-31t153152.937.jpg",
+      "fonte": "g1 Economia",
+      "data": "01/01/2027",
+      "link": "https://g1.globo.com/loterias/noticia/2026/12/31/mega-da-virada-2026-prazo-para-apostas-regulares-ja-acabou-boloes-vao-ate-as-9h-de-sexta.ghtml",
+      "materia": "",
+      "slides": [
+        {
+          "titulo": "O que aconteceu",
+          "topicos": [
+            "As apostas regulares para a Mega da Virada de 2026 encerraram-se às 22h de quinta-feira (31), enquanto os Bolões Caixa digitais seguem até as 9h de sexta-feira (1º de janeiro de 2027).",
+            "O sorteio da Mega da Virada está marcado para as 11h de sexta-feira, dia 1º de janeiro de 2027, data em que também ocorre a venda final dos bolões.",
+            "A aposta mínima com 6 números custava **R$ 6,00,** sendo possível marcar mais dezenas ou usar a Surpresinha, modalidade na qual o sistema escolhe os números de forma aleatória."
+          ]
+        },
+        {
+          "titulo": "Mais detalhes",
+          "topicos": [
+            "Para ganhar o prêmio principal é preciso acertar as 6 dezenas sorteadas entre 60 disponíveis, havendo também premiações para quem acertar 5 ou 4 números.",
+            "O prêmio da Mega da Virada não acumula: se não houver acertadores de 6 números, o valor vai para quem acertar a quina, e na ausência destes, para a quadra.",
+            "As apostas puderam ser feitas em mais de **13 mil** lotéricas no Brasil ou digitalmente por pessoas maiores de **18 anos** com CPF válido e cadastro no portal ou aplicativo Loterias Caixa."
+          ]
+        }
+      ],
+      "hashtags": [
+        "#BomDiaVarejo",
+        "#economia",
+        "#varejo",
+        "#mercado",
+        "#negocios"
       ],
       "feed": false
     }
