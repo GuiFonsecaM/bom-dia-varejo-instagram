@@ -2002,7 +2002,32 @@
   "g1.globo.com/carros/noticia/2027/01/01/ipva-2027-calendario.ghtml",
   "g1.globo.com/economia/noticia/2027/01/01/calendario-bpcloas-janeiro-2027-veja-datas-de-pagamento.ghtml",
   "g1.globo.com/mundo/noticia/2026/12/31/trump-nomeia-lee-zeldin-como-embaixador-interino-dos-eua-na-onu.ghtml",
-  "poder360.com.br/poder-economia/salario-minimo-de-r-1-743-entra-em-vigor-nesta-6a-feira"
+  "poder360.com.br/poder-economia/salario-minimo-de-r-1-743-entra-em-vigor-nesta-6a-feira",
+  "mercadoeconsumo.com.br/01/01/2027/ecommerce/e-commerce-deve-faturar-r-398-bilhoes-em-dezembro-alta-de-145-projeta-neotrust",
+  "mercadoeconsumo.com.br/01/01/2027/economia/lci-e-lca-passam-a-pagar-ir-de-5-em-2027-veja-o-que-muda",
+  "mercadoeconsumo.com.br/01/01/2027/destaque-do-dia/inadimplencia-e-reforma-tributaria-os-desafios-do-brasil-em-2027-sob-o-olhar-do-financial-times",
+  "mercadoeconsumo.com.br/01/01/2027/nrf-retails-big-show/nrf-2027-abre-programacao-com-ceo-mundial-da-amazon-stores-para-debater-ia-no-varejo",
+  "mercadoeconsumo.com.br/01/01/2027/artigos/em-2027-depender-de-um-unico-salario-pode-ser-um-risco-que-voce-nao-deveria-correr",
+  "agenciabrasil.ebc.com.br/politica/noticia/2027-01/gauchos-pedalam-2-mil-km-do-rs-ao-df-para-acompanhar-posse-de-lula",
+  "g1.globo.com/politica/noticia/2027/01/01/posse-lula-133-paises-e-37-organismos-internacionais-confirmam-presenca-veja-lista-completa.ghtml",
+  "poder360.com.br/poder-sustentavel/nordeste-e-parte-do-sudeste-devem-ter-chuva-acima-da-media-em-janeiro",
+  "poder360.com.br/poder-brasil/inmet-emite-aviso-de-perigo-para-tempestade-em-21-estados-no-sabado",
+  "poder360.com.br/poder-governo/170-delegacoes-internacionais-confirmam-presenca-na-posse-de-lula",
+  "g1.globo.com/mundo/noticia/2027/01/01/cuba-abre-visita-a-base-bombardeada-pelos-eua-e-nega-producao-de-drones-de-ataque.ghtml",
+  "poder360.com.br/poder-economia/inss-comeca-a-receber-pedidos-de-salario-paternidade",
+  "poder360.com.br/poder-justica/vorcaro-passa-virada-do-ano-na-papudinha-apos-alta-hospitalar",
+  "g1.globo.com/mundo/noticia/2027/01/01/caminhao-explode-em-nova-york.ghtml",
+  "poder360.com.br/poder-internacional/cuba-confirma-producao-de-drones-militares-em-area-atacada-pelos-eua",
+  "bbc.com/portuguese/articles/c39wwggjzrp2o",
+  "poder360.com.br/poder-internacional/guerra-na-ucrania-ja-dura-4-anos-e-10-meses-e-soma-660-mil-mortos",
+  "poder360.com.br/poder-justica/leia-a-integra-da-proposta-de-fux-para-mudar-o-regimento-do-stf",
+  "g1.globo.com/mundo/noticia/2027/01/01/bombardeio-militar-colombia.ghtml",
+  "g1.globo.com/mundo/noticia/2027/01/01/video-holandeses-ignoram-proibicao-e-soltam-fogos-de-artificio-para-celebrar-ano-novo.ghtml",
+  "g1.globo.com/mundo/noticia/2027/01/01/rubio-x-vance-o-que-o-ataque-a-cuba-projeta-para-a-sucessao-de-trump.ghtml",
+  "bbc.com/portuguese/articles/cmdee2gwljnyo",
+  "g1.globo.com/mundo/noticia/2027/01/01/jogador-brasileiro-arthur-sales-do-mamelodi-sundonws-morre.ghtml",
+  "g1.globo.com/mundo/noticia/2026/12/31/avalanche-deixa-dezenas-de-mortos-na-caxemira-indiana.ghtml",
+  "g1.globo.com/mundo/noticia/2026/12/31/explosao-e-ouvida-em-cidade-no-sul-do-ira-origem-e-desconhecida.ghtml"
  ],
  "postados": [
   {
@@ -3645,6 +3670,34 @@
    "titulo": "Salário mínimo de R$ 1.743 entra em vigor nesta 6ª feira",
    "em": "2027-01-01 16:00",
    "feed": true
+  },
+  {
+   "chave": "mercadoeconsumo.com.br/01/01/2027/ecommerce/e-commerce-deve-faturar-r-398-bilhoes-em-dezembro-alta-de-145-projeta-neotrust",
+   "categoria": "Varejo",
+   "titulo": "E-commerce deve faturar R$ 39,8 bilhões em dezembro, alta de 14,5%, projeta Neotrust",
+   "em": "2027-01-01 19:00",
+   "feed": true
+  },
+  {
+   "chave": "mercadoeconsumo.com.br/01/01/2027/economia/lci-e-lca-passam-a-pagar-ir-de-5-em-2027-veja-o-que-muda",
+   "categoria": "Economia",
+   "titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
+   "em": "2027-01-01 19:00",
+   "feed": false
+  },
+  {
+   "chave": "agenciabrasil.ebc.com.br/politica/noticia/2027-01/gauchos-pedalam-2-mil-km-do-rs-ao-df-para-acompanhar-posse-de-lula",
+   "categoria": "Política",
+   "titulo": "Gaúchos pedalam 2 mil km do RS ao DF para acompanhar a posse de Lula",
+   "em": "2027-01-01 19:00",
+   "feed": false
+  },
+  {
+   "chave": "g1.globo.com/mundo/noticia/2027/01/01/cuba-abre-visita-a-base-bombardeada-pelos-eua-e-nega-producao-de-drones-de-ataque.ghtml",
+   "categoria": "Mundo",
+   "titulo": "Cuba abre visita à base bombardeada pelos EUA e nega produção de drones de ataque",
+   "em": "2027-01-01 19:00",
+   "feed": false
   }
  ]
 }
