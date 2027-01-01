@@ -2001,7 +2001,8 @@
   "moneytimes.com.br/novo-salario-minimo-ja-esta-valendo-veja-valor-do-reajuste-mlem",
   "g1.globo.com/carros/noticia/2027/01/01/ipva-2027-calendario.ghtml",
   "g1.globo.com/economia/noticia/2027/01/01/calendario-bpcloas-janeiro-2027-veja-datas-de-pagamento.ghtml",
-  "g1.globo.com/mundo/noticia/2026/12/31/trump-nomeia-lee-zeldin-como-embaixador-interino-dos-eua-na-onu.ghtml"
+  "g1.globo.com/mundo/noticia/2026/12/31/trump-nomeia-lee-zeldin-como-embaixador-interino-dos-eua-na-onu.ghtml",
+  "poder360.com.br/poder-economia/salario-minimo-de-r-1-743-entra-em-vigor-nesta-6a-feira"
  ],
  "postados": [
   {
@@ -3637,6 +3638,13 @@
    "titulo": "Mega da Virada 2026: prazo para apostas regulares já acabou; bolões vão até as 9h",
    "em": "2027-01-01 13:00",
    "feed": false
+  },
+  {
+   "chave": "poder360.com.br/poder-economia/salario-minimo-de-r-1-743-entra-em-vigor-nesta-6a-feira",
+   "categoria": "Política",
+   "titulo": "Salário mínimo de R$ 1.743 entra em vigor nesta 6ª feira",
+   "em": "2027-01-01 16:00",
+   "feed": true
   }
  ]
 }

@@ -2,84 +2,6 @@
   "posts": [
     {
       "tipo": "noticia",
-      "categoria": "Varejo",
-      "manchete": "ClickBus passa a oferecer parcelamento via Pix em parceria **com a Pagaleve**",
-      "subtitulo": "A ClickBus passou a disponibilizar o parcelamento de passagens de ônibus via Pix em seu site e aplicativo",
-      "imagem": "https://mercadoeconsumo.com.br/wp-content/uploads/2026/12/clickbus_mercadoconsumo2026_divulgacao.webp",
-      "fonte": "Mercado & Consumo",
-      "data": "01/01/2027",
-      "link": "https://mercadoeconsumo.com.br/01/01/2027/servicos/clickbus-passa-a-oferecer-parcelamento-via-pix-em-parceria-com-a-pagaleve/",
-      "materia": "",
-      "slides": [
-        {
-          "titulo": "O que aconteceu",
-          "topicos": [
-            "A ClickBus passou a disponibilizar o parcelamento de passagens de ônibus via Pix em seu site e aplicativo, por meio de uma parceria com a Pagaleve.",
-            "A nova modalidade permite dividir o pagamento sem comprometer o limite do cartão de crédito, visando atrair clientes que ainda compram em guichês físicos.",
-            "A novidade foi lançada durante a alta temporada do setor, período que vai da Black Friday ao Carnaval e na qual a empresa projeta um crescimento de cerca de **30%** nas vendas."
-          ]
-        },
-        {
-          "titulo": "Mais detalhes",
-          "topicos": [
-            "O sistema da Pagaleve emprega inteligência artificial para avaliar mais de 100 variáveis em até três segundos, realizando uma análise de risco a cada transação.",
-            "A tecnologia dispensa o histórico de crédito tradicional e atende consumidores com restrições ou limites reduzidos, ampliando o alcance da fintech no setor de viagens."
-          ]
-        }
-      ],
-      "hashtags": [
-        "#BomDiaVarejo",
-        "#varejo",
-        "#supermercado",
-        "#atacarejo",
-        "#varejoalimentar"
-      ],
-      "feed": true
-    },
-    {
-      "tipo": "mundo",
-      "categoria": "Mundo",
-      "manchete": "Ano de eleições decisivas pode ter profundo impacto **na União Europeia**",
-      "subtitulo": "",
-      "imagem": "https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/p/Bzb8ySRw6iSIzLlm7tlQ/afp-20261206-d9n36vx-v1-highres-italypoliticspartiesatreju.jpg",
-      "fonte": "g1 Mundo",
-      "data": "01/01/2027",
-      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/ano-de-eleicoes-decisivas-pode-ter-profundo-impacto-na-uniao-europeia.ghtml",
-      "materia": "",
-      "slides": [
-        {
-          "titulo": "O que aconteceu",
-          "topicos": [
-            "A União Europeia enfrenta um ciclo de eleições decisivas que podem alterar a configuração de poder e paralisar o processo decisório do bloco, impulsionadas pela ascensão de forças eurocéticas.",
-            "A OCDE prevê um crescimento econômico de apenas **1,1%** na zona do euro em 2027, mantendo um patamar lento e com países registrando crescimento zero, segundo analistas da Amundi."
-          ]
-        },
-        {
-          "titulo": "Mais detalhes",
-          "topicos": [
-            "Na Espanha, uma eleição antecipada em novembro de 2026 encerrou oito anos de governo do premiê Pedro Sánchez, abrindo caminho para o conservador Alberto Núñez Feijóo negociar governo com o partido de ultradireita Vox.",
-            "A eleição presidencial francesa, marcada para abril e maio de 2027, coloca a líder da ultradireita Marine Le Pen à frente nas pesquisas, em um país tecnicamente em recessão e com déficit orçamentário superior a **5%** do PIB."
-          ]
-        },
-        {
-          "titulo": "Contexto",
-          "topicos": [
-            "Marine Le Pen prometeu reduzir a Comissão Europeia a um secretariado, cortar a contribuição francesa ao orçamento da UE, engavetar ampliações do bloco e interromper o financiamento à Ucrânia.",
-            "Outros países europeus como Itália, Polônia, Grécia, Alemanha, Estônia, Finlândia e Eslováquia também passam por disputas eleitorais estaduais ou parlamentares capazes de impactar a unidade e as políticas futuras do bloco."
-          ]
-        }
-      ],
-      "hashtags": [
-        "#BomDiaVarejo",
-        "#mundo",
-        "#economiaglobal",
-        "#noticias",
-        "#internacional"
-      ],
-      "feed": false
-    },
-    {
-      "tipo": "noticia",
       "categoria": "Política",
       "manchete": "Salário mínimo de **R$ 1.743** entra em vigor nesta 6ª feira",
       "subtitulo": "O novo salário mínimo nacional de R$ 1.743 entra em vigor nesta sexta-feira (1º.jan.2027)",
@@ -113,44 +35,7 @@
         "#brasil",
         "#noticias"
       ],
-      "feed": false
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Economia",
-      "manchete": "Mega da Virada 2026: prazo para apostas regulares já acabou; bolões vão **até as 9h**",
-      "subtitulo": "As apostas regulares para a Mega da Virada de 2026 encerraram-se às 22h de quinta-feira (31)",
-      "imagem": "https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/9/S/A5AOnATE6jezZxqu4YbQ/midia-de-distribuicao-g1-2025-12-31t153152.937.jpg",
-      "fonte": "g1 Economia",
-      "data": "01/01/2027",
-      "link": "https://g1.globo.com/loterias/noticia/2026/12/31/mega-da-virada-2026-prazo-para-apostas-regulares-ja-acabou-boloes-vao-ate-as-9h-de-sexta.ghtml",
-      "materia": "",
-      "slides": [
-        {
-          "titulo": "O que aconteceu",
-          "topicos": [
-            "As apostas regulares para a Mega da Virada de 2026 encerraram-se às 22h de quinta-feira (31), enquanto os Bolões Caixa digitais seguem até as 9h de sexta-feira (1º de janeiro de 2027).",
-            "O sorteio da Mega da Virada está marcado para as 11h de sexta-feira, dia 1º de janeiro de 2027, data em que também ocorre a venda final dos bolões.",
-            "A aposta mínima com 6 números custava **R$ 6,00,** sendo possível marcar mais dezenas ou usar a Surpresinha, modalidade na qual o sistema escolhe os números de forma aleatória."
-          ]
-        },
-        {
-          "titulo": "Mais detalhes",
-          "topicos": [
-            "Para ganhar o prêmio principal é preciso acertar as 6 dezenas sorteadas entre 60 disponíveis, havendo também premiações para quem acertar 5 ou 4 números.",
-            "O prêmio da Mega da Virada não acumula: se não houver acertadores de 6 números, o valor vai para quem acertar a quina, e na ausência destes, para a quadra.",
-            "As apostas puderam ser feitas em mais de **13 mil** lotéricas no Brasil ou digitalmente por pessoas maiores de **18 anos** com CPF válido e cadastro no portal ou aplicativo Loterias Caixa."
-          ]
-        }
-      ],
-      "hashtags": [
-        "#BomDiaVarejo",
-        "#economia",
-        "#varejo",
-        "#mercado",
-        "#negocios"
-      ],
-      "feed": false
+      "feed": true
     }
   ]
 }
