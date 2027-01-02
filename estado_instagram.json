@@ -2027,7 +2027,32 @@
   "bbc.com/portuguese/articles/cmdee2gwljnyo",
   "g1.globo.com/mundo/noticia/2027/01/01/jogador-brasileiro-arthur-sales-do-mamelodi-sundonws-morre.ghtml",
   "g1.globo.com/mundo/noticia/2026/12/31/avalanche-deixa-dezenas-de-mortos-na-caxemira-indiana.ghtml",
-  "g1.globo.com/mundo/noticia/2026/12/31/explosao-e-ouvida-em-cidade-no-sul-do-ira-origem-e-desconhecida.ghtml"
+  "g1.globo.com/mundo/noticia/2026/12/31/explosao-e-ouvida-em-cidade-no-sul-do-ira-origem-e-desconhecida.ghtml",
+  "g1.globo.com/trabalho-e-carreira/noticia/2027/01/02/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
+  "g1.globo.com/carros/noticia/2027/01/02/gwm-tank-300-vira-flex-sem-perder-a-vocacao-de-jipao-g1-testou-na-cidade-e-na-trilha.ghtml",
+  "g1.globo.com/politica/noticia/2027/01/02/governo-paga-r-461-bilhoes-em-emendas-parlamentares-em-2026-valor-e-recorde.ghtml",
+  "mercadoeconsumo.com.br/02/01/2027/gestao/grupo-edson-queiroz-tem-novo-presidente-executivo-confira-outras-mudancas",
+  "poder360.com.br/poder-economia/brasil-amplia-mercados-para-o-agro-na-africa-e-na-america-central",
+  "g1.globo.com/politica/noticia/2027/01/02/china-e-russia-enviam-representantes-de-nivel-mais-alto-que-os-eua-para-a-posse-de-lula.ghtml",
+  "g1.globo.com/mundo/noticia/2027/01/01/trump-ataque-eua-ira.ghtml",
+  "poder360.com.br/poder-infra/anac-prorroga-prazo-para-obras-no-aeroporto-de-fernando-de-noronha",
+  "infomoney.com.br/onde-investir/fiis-ou-renda-fixa-em-2027-veja-para-que-serve-cada-investimento-na-carteira",
+  "infomoney.com.br/minhas-financas/ipva-2027-quais-veiculos-tem-isencao-do-imposto",
+  "poder360.com.br/poder-saude/casos-de-sindrome-respiratoria-aguda-grave-por-covid-aumentam",
+  "g1.globo.com/mundo/noticia/2027/01/02/manifestante-joga-tinta-vermelha-no-quadro-a-noite-estrelada-de-van-gogh-em-nova-york.ghtml",
+  "poder360.com.br/poder-internacional/eua-dizem-que-cuba-depende-da-china-para-desenvolver-drones",
+  "g1.globo.com/mundo/noticia/2027/01/02/video-reporter-atingida-bombardeio-iraque.ghtml",
+  "g1.globo.com/mundo/ao-vivo/eua-ataque-ira.ghtml",
+  "poder360.com.br/poder-china/chanceler-chines-traca-prioridades-da-politica-externa-para-2027",
+  "g1.globo.com/mundo/noticia/2027/01/02/ofensiva-de-trump-contra-o-ira-expoe-fragilidade-politica-do-presidente-diante-da-perda-de-controle-do-congresso-dizem-especialistas.ghtml",
+  "g1.globo.com/mundo/noticia/2027/01/02/ira-afirma-que-lider-supremo-esta-vivo.ghtml",
+  "poder360.com.br/poder-internacional/assessor-do-lider-supremo-do-ira-e-morto-em-ataque-de-israel-e-eua",
+  "poder360.com.br/poder-tech/sp-tera-rede-para-conectar-startups-e-centros-de-pesquisa",
+  "poder360.com.br/poder-china/mineradoras-da-china-pedem-mais-protecao-a-projetos-no-exterior",
+  "g1.globo.com/mundo/noticia/2027/01/02/trump-diz-ter-atingido-159-locais-ira-mapa.ghtml",
+  "g1.globo.com/mundo/noticia/2027/01/02/embaixadas-dos-eua-no-iraque-e-na-arabia-saudita-sao-alvos-de-ataques-com-drones-dizem-agencias.ghtml",
+  "g1.globo.com/mundo/noticia/2027/01/02/eua-acusam-ira-de-preparar-ataques-contra-autoridades-do-governo-trump.ghtml",
+  "g1.globo.com/mundo/noticia/2027/01/02/agencia-nuclear-da-onu-monitora-situacao-apos-ataque-a-instalacao-no-ira.ghtml"
  ],
  "postados": [
   {
@@ -3697,6 +3722,34 @@
    "categoria": "Mundo",
    "titulo": "Cuba abre visita à base bombardeada pelos EUA e nega produção de drones de ataque",
    "em": "2027-01-01 19:00",
+   "feed": false
+  },
+  {
+   "chave": "g1.globo.com/carros/noticia/2027/01/02/gwm-tank-300-vira-flex-sem-perder-a-vocacao-de-jipao-g1-testou-na-cidade-e-na-trilha.ghtml",
+   "categoria": "Varejo",
+   "titulo": "GWM Tank 300 vira flex sem perder a vocação de jipão; g1 testou na cidade e na trilha",
+   "em": "2027-01-02 09:00",
+   "feed": true
+  },
+  {
+   "chave": "g1.globo.com/trabalho-e-carreira/noticia/2027/01/02/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
+   "categoria": "Economia",
+   "titulo": "Abono salarial PIS/Pasep 2027: veja calendário, quem tem direito e as regras para receber",
+   "em": "2027-01-02 09:00",
+   "feed": false
+  },
+  {
+   "chave": "g1.globo.com/politica/noticia/2027/01/02/governo-paga-r-461-bilhoes-em-emendas-parlamentares-em-2026-valor-e-recorde.ghtml",
+   "categoria": "Política",
+   "titulo": "Governo paga R$ 46,1 bilhões em emendas parlamentares em 2026; valor nominal é recorde",
+   "em": "2027-01-02 09:00",
+   "feed": false
+  },
+  {
+   "chave": "g1.globo.com/mundo/noticia/2027/01/01/trump-ataque-eua-ira.ghtml",
+   "categoria": "Mundo",
+   "titulo": "Trump confirma ataque dos EUA ao Irã: 'Ofensiva como poucas vezes se viu na era militar moderna'",
+   "em": "2027-01-02 09:00",
    "feed": false
   }
  ]

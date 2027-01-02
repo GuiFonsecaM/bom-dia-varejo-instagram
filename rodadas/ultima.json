@@ -1,3 +1,160 @@
 {
-  "posts": []
+  "posts": [
+    {
+      "tipo": "noticia",
+      "categoria": "Varejo",
+      "manchete": "GWM Tank 300 vira flex sem perder a vocação de jipão; g1 testou na cidade **e na trilha**",
+      "subtitulo": "A GWM Brasil e a Bosch do Brasil apresentaram o GWM Tank 300 PHEV Flex",
+      "imagem": "https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/9/yLlUFVToCZc93tCzkGTw/editada-01.jpg",
+      "fonte": "g1 Economia",
+      "data": "02/01/2027",
+      "link": "https://g1.globo.com/carros/noticia/2027/01/02/gwm-tank-300-vira-flex-sem-perder-a-vocacao-de-jipao-g1-testou-na-cidade-e-na-trilha.ghtml",
+      "materia": "",
+      "slides": [
+        {
+          "titulo": "O que aconteceu",
+          "topicos": [
+            "A GWM Brasil e a Bosch do Brasil apresentaram o GWM Tank 300 PHEV Flex, apontado como o primeiro híbrido plug-in flex do mundo, apresentado no Salão de Pequim em abril de 2026 e vendido por **R$ 342 mil**.",
+            "O sistema combina um motor elétrico a um 2.0 turbo que aceita gasolina ou etanol, entregando 394 cv de potência combinada, 750 Nm de torque e aceleração de 0 a 100 km/h em 6,8 segundos."
+          ]
+        },
+        {
+          "titulo": "Mais detalhes",
+          "topicos": [
+            "A bateria de 37,1 kWh garante autonomia elétrica de até 74 km pelo Inmetro ou 106 km pelo ciclo WLTP, podendo ir de **30%** a **80%** de carga em cerca de 24 minutos em carregadores rápidos de até 50 kW.",
+            "Segundo dados do Inmetro, o consumo com gasolina é de 18,3 km/l na cidade e 18,8 km/l na estrada, enquanto com etanol registra 13,1 km/l na cidade e 14,1 km/l na estrada."
+          ]
+        },
+        {
+          "titulo": "Contexto",
+          "topicos": [
+            "O modelo mantém a plataforma Hi4-T com chassi, tração 4x4 com reduzida, câmbio automático de nove marchas, bloqueios eletrônicos de diferenciais e capacidade para atravessar trechos alagados de até 700 mm.",
+            "A cabine traz bancos em couro Nappa com massagem, painel com duas telas de 12,3 polegadas e conexão 4G com pacote de conectividade gratuito por dois anos, além de recursos de assistência à condução de nível 2+."
+          ]
+        }
+      ],
+      "hashtags": [
+        "#BomDiaVarejo",
+        "#varejo",
+        "#supermercado",
+        "#atacarejo",
+        "#varejoalimentar"
+      ],
+      "feed": true
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Economia",
+      "manchete": "Abono salarial PIS/Pasep 2027: veja calendário, quem tem direito e as **regras para receber**",
+      "subtitulo": "O Ministério do Trabalho e Emprego divulgou o calendário 2027 do abono salarial PIS/Pasep",
+      "imagem": "https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/d/v/hfKVQUQaaJzXq5MEANiA/saque-do-pis-foto-jose-cruz-agencia-brasil.jpg",
+      "fonte": "g1 Economia",
+      "data": "02/01/2027",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/02/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
+      "materia": "",
+      "slides": [
+        {
+          "titulo": "O que aconteceu",
+          "topicos": [
+            "O Ministério do Trabalho e Emprego divulgou o calendário 2027 do abono salarial PIS/Pasep, com pagamentos iniciando em 15 de fevereiro e se estendendo até 16 de agosto.",
+            "O benefício, de até um salário mínimo, será destinado a trabalhadores formais que atuaram em 2025, com estimativa de **25,4 milhões** de beneficiários e desembolso total de **R$ 33,3 bilhões**."
+          ]
+        },
+        {
+          "titulo": "Mais detalhes",
+          "topicos": [
+            "Desde 2026, os depósitos são feitos no dia 15 de cada mês; se a data cair em fim de semana ou feriado, o pagamento é antecipado ou transferido para o primeiro dia útil seguinte, e os valores ficam disponíveis para saque até 30 de dezembro de 2027.",
+            "A partir de 5 de fevereiro, os trabalhadores podem consultar banco, data e valor do benefício pelo aplicativo Carteira de Trabalho Digital ou no portal gov.br."
+          ]
+        },
+        {
+          "titulo": "Contexto",
+          "topicos": [
+            "As regras de elegibilidade mudaram: o limite de renda passou a ser corrigido apenas pelo INPC, não mais pelo salário mínimo; em 2027 o critério é remuneração média mensal de até **R$ 2.874,** equivalente a 1,5 salário mínimo futuro.",
+            "Para ter direito, o trabalhador deve estar inscrito no programa há pelo menos cinco anos, ter trabalhado formalmente no mínimo 30 dias em 2025, ter renda média dentro do limite e ter informações corretas na RAIS ou eSocial; os demais requisitos permanecem iguais."
+          ]
+        }
+      ],
+      "hashtags": [
+        "#BomDiaVarejo",
+        "#economia",
+        "#varejo",
+        "#mercado",
+        "#negocios"
+      ],
+      "feed": false
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Política",
+      "manchete": "Governo paga **R$ 46,1 bilhões** em emendas parlamentares em 2026; valor nominal é recorde",
+      "subtitulo": "O governo federal pagou um recorde nominal de R$ 46,12 bilhões em emendas parlamentares em 2026",
+      "imagem": "https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/A/tSID1SRbmUJpvWXekRfw/46735749802-a1deb07044-k.jpg",
+      "fonte": "g1 Política",
+      "data": "02/01/2027",
+      "link": "https://g1.globo.com/politica/noticia/2027/01/02/governo-paga-r-461-bilhoes-em-emendas-parlamentares-em-2026-valor-e-recorde.ghtml",
+      "materia": "",
+      "slides": [
+        {
+          "titulo": "O que aconteceu",
+          "topicos": [
+            "O governo federal pagou um recorde nominal de **R$ 46,12 bilhões** em emendas parlamentares em 2026, conforme dados do painel Siga Brasil, do Senado Federal.",
+            "Do total pago em 2026, **R$ 33,7 bilhões** vieram do Orçamento deste ano e **R$ 12,4 bilhões** foram classificados como restos a pagar de anos anteriores.",
+            "A maior fatia dos recursos, equivalente a **R$ 26,7 bilhões** ou **58%** do total, foi direcionada para a área da saúde ao longo de 2026."
+          ]
+        },
+        {
+          "titulo": "Mais detalhes",
+          "topicos": [
+            "As emendas individuais somaram **R$ 26,4 bilhões**, as de comissão alcançaram **R$ 10,4 bilhões** e as de bancadas estaduais totalizaram **R$ 8,7 bilhões**.",
+            "As chamadas emendas PIX somaram **R$ 6,77 bilhões** em 2026, apresentando execução rápida em que **99%** do valor autorizado foi pago dentro do ano.",
+            "O governo também quitou **R$ 654,4 milhões** em restos a pagar de emendas de relator, modelo considerado inconstitucional pelo STF em 2022."
+          ]
+        }
+      ],
+      "hashtags": [
+        "#BomDiaVarejo",
+        "#politica",
+        "#economia",
+        "#brasil",
+        "#noticias"
+      ],
+      "feed": false
+    },
+    {
+      "tipo": "mundo",
+      "categoria": "Mundo",
+      "manchete": "Trump confirma ataque dos EUA ao Irã: 'Ofensiva como poucas vezes se viu na **era militar moderna'**",
+      "subtitulo": "",
+      "imagem": "https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/A/AxGsaFQuueyvX33CgJbg/2026-12-28t163650z-1912708253-rc24hpawifbi-rtrmadp-3-usa-trump.jpg",
+      "fonte": "g1 Mundo",
+      "data": "02/01/2027",
+      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/trump-ataque-eua-ira.ghtml",
+      "materia": "",
+      "slides": [
+        {
+          "titulo": "O que aconteceu",
+          "topicos": [
+            "O presidente dos Estados Unidos, Donald Trump, confirmou uma ofensiva militar contra o Irã realizada na noite de sexta-feira, com madrugadas de sábado, dia 2.",
+            "Os ataques conjunturais envolveram mísseis, aeronaves e drones, contando com a participação de Israel e atingindo a capital Teerã e Mashhad.",
+            "A ação israelense teve como alvo líderes iranianos de alto escalão, incluindo o novo líder supremo Mojtaba Khamenei, cujo bunker foi atingido."
+          ]
+        },
+        {
+          "titulo": "Mais detalhes",
+          "topicos": [
+            "Trump justificou a investida citando ameaças iranianas de **47 anos**, planos de assassinato de autoridades e o avanço em direção a armas nucleares e químicas."
+          ]
+        }
+      ],
+      "hashtags": [
+        "#BomDiaVarejo",
+        "#mundo",
+        "#economiaglobal",
+        "#noticias",
+        "#internacional"
+      ],
+      "feed": false
+    }
+  ]
 }
